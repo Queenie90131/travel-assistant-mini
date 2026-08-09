@@ -1,0 +1,4 @@
+<view class="timeline-entry timeline-entry--{{entry.kind}}" bindtap="openNode" role="button" aria-label="查看{{entry.title}}详情">
+  <view class="time-column"><text class="time">{{entry.startsAt}}</text><text class="category">{{entry.kindLabel}}</text></view>
+  <view class="entry-body"><text class="entry-title">{{entry.title}}</text><text class="entry-note">{{entry.note}}</text></view>
+</view>

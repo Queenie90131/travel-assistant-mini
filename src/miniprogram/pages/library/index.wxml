@@ -1,0 +1,6 @@
+<view class="library-page">
+  <text class="library-title">随身资料</text>
+  <view class="pdf-sheet"><view><text class="sheet-title">行程 PDF</text><text class="sheet-meta">{{pdfStatus}}</text></view><button bindtap="openPdf">打开</button></view>
+  <view class="notes-section"><text class="section-title">本机备注</text><text wx:if="{{!notes.length}}" class="empty-note">还没有备注。进入地点详情后可以随手记一条。</text><view wx:for="{{notes}}" wx:key="id" class="note-row">{{item.content}}</view></view>
+  <view class="offline-note"><text>弱网说明</text><text>当天文字、地址和备注保留在本机；地图、图片和音频失败时仍可继续看路线清单。</text></view>
+</view>

@@ -1,0 +1,42 @@
+<!--
+THESIS: 把登录变成朋友递来的旅行手账封面，拒绝标准账号页。
+OWN-WORLD: 主题色、路线针和纸张色；地图线、票签、半透明行程卡。
+STORY: 用户先认出路线和目的地，再留下称呼，随后进入朋友准备好的旅程。
+FIRST VIEWPORT: 全屏插画地图占上半部，标题贴左，输入卡悬浮在下方安全区。
+FORM: C1 日式旅行编辑感，沿用已批准线框结构；seed-key c1-route-journal.
+FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, and DESIGN.md
+-->
+<view class="onboarding-page">
+  <view class="map-scene" aria-hidden="true">
+    <view class="sun-disc"></view>
+    <view class="bay-shape"></view>
+    <view class="route-thread route-thread--one"></view>
+    <view class="route-thread route-thread--two"></view>
+    <view wx:for="{{mapPins}}" wx:key="id" class="map-pin map-pin--{{item.position}}"><text>{{item.label}}</text></view>
+    <view class="postcard postcard--one"><view class="postcard-mark"></view><text>{{postcards[0]}}</text></view>
+    <view class="postcard postcard--two"><view class="postcard-wave"></view><text>{{postcards[1]}}</text></view>
+  </view>
+
+  <view class="intro-copy">
+    <text class="trip-stamp">{{tripStamp}}</text>
+    <text class="intro-title">{{introTitle}}</text>
+    <text class="intro-body">{{introBody}}</text>
+  </view>
+
+  <view class="entry-panel">
+    <label class="field-label" for="name">怎么称呼你？</label>
+    <input
+      id="name"
+      class="name-input"
+      value="{{name}}"
+      maxlength="20"
+      placeholder="请输入你的姓名，开启旅程"
+      placeholder-class="name-placeholder"
+      bindinput="onNameInput"
+      confirm-type="go"
+      bindconfirm="onEnter"
+    />
+    <text class="field-help">不用注册，也没有密码。姓名只保存在这台手机。</text>
+    <button class="enter-button" loading="{{submitting}}" bindtap="onEnter">开启我的旅程</button>
+  </view>
+</view>

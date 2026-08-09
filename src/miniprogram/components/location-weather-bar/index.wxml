@@ -1,0 +1,5 @@
+<view class="location-bar">
+  <button class="location-button" bindtap="selectLocation"><text class="location-dot"></text>{{location}}⌄</button>
+  <text wx:if="{{weatherLabel}}" class="weather-label">{{weatherLabel}}</text>
+  <button wx:if="{{canRetry}}" class="retry-button" bindtap="retry">重新获取</button>
+</view>

@@ -1,0 +1,11 @@
+<view class="welcome-page">
+  <view class="orbit orbit--one"></view>
+  <view class="orbit orbit--two"></view>
+  <view class="ticket">
+    <text class="ticket-name">{{displayName}} 的专属路线</text>
+    <text class="welcome-title">恭喜，检测到你有一位\n神仙级朋友。</text>
+    <text class="welcome-copy">{{welcomeCopy}}</text>
+    <view class="loading-track"><view class="loading-bar"></view></view>
+    <button class="skip-button" bindtap="skipWelcome">等不及了，直接看行程</button>
+  </view>
+</view>

@@ -1,0 +1,4 @@
+<view class="facts-strip">
+  <view><text class="fact-label">{{facts.timeLabel}}</text><text class="fact-value">{{facts.timeSummary}}</text></view>
+  <view><text class="fact-label">信息核验</text><text class="fact-value">{{facts.verifiedAt}}</text></view>
+</view>

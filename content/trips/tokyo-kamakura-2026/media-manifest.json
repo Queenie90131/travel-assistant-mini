@@ -1,0 +1,282 @@
+{
+  "schemaVersion": "1.0.0",
+  "items": {
+    "grand-hyatt-tokyo.jpg": {
+      "nodeIds": [
+        "grand-hyatt-tokyo"
+      ],
+      "sourceUrl": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2014/09/21/1712/TYOGH-P465-Lobby.jpg/TYOGH-P465-Lobby.16x9.jpg?imwidth=1200",
+      "sha256": "4c567fad5153900bffba3ab2fe12b7e52b31e0abb69b73b39f8501851cd6c20d",
+      "bytes": 36284,
+      "width": 720,
+      "height": 405,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "asakusa-sushi-ken.jpg": {
+      "nodeIds": [
+        "asakusa-sushi-ken"
+      ],
+      "sourceUrl": "https://www.asakusa-sushiken.com/img/photo_image1.jpg",
+      "sha256": "5899c11d47cdf4e3de911daac4c67a60e703f105789f085fe1392819f656b0e5",
+      "bytes": 39253,
+      "width": 620,
+      "height": 413,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "asakusa-culture-center.jpg": {
+      "nodeIds": [
+        "asakusa-culture-center"
+      ],
+      "sourceUrl": "https://www.city.taito.lg.jp/bunka_kanko/kankoinfo/info/oyakudachi/kankocenter/a-tic-gaiyo.images/IMGP1077.JPG",
+      "sha256": "b2954de89d980a5d308cec646564ada143e2ecf5beac7a52cee0c65593b2a6d0",
+      "bytes": 50391,
+      "width": 620,
+      "height": 1102,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "asakusa-kaminarimon.jpg": {
+      "nodeIds": [
+        "sensoji"
+      ],
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaminarimon_(outer_gate),_Sensoji_Temple,_Akakusa,_Tokyo.jpg",
+      "sha256": "90690d9b3db3ff51cd70aca7f62feb96fed859f49be2076fdf7c81ba6727b652",
+      "bytes": 42598,
+      "width": 620,
+      "height": 465,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "tokyo-cruise.jpg": {
+      "nodeIds": [
+        "tokyo-cruise-asakusa-odaiba"
+      ],
+      "sourceUrl": "https://www.suijobus.co.jp/wp/wp-content/uploads/2016/05/link-ship.jpg",
+      "sha256": "11132c8ec19402a4a067e8e5878bd93c0f61b25d9fa4980103a831a6fbe7e66e",
+      "bytes": 40790,
+      "width": 620,
+      "height": 620,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "odaiba-seaside-park.jpg": {
+      "nodeIds": [
+        "odaiba-seaside-park"
+      ],
+      "sourceUrl": "https://www.tptc.co.jp/cms/tptc/park/pages/images/01_02/img_slider2_10.jpg",
+      "sha256": "e1dfe75ca3178f4ac0224683c7ed103c2d67f74d2f444a4f9245f3163e6375fa",
+      "bytes": 39124,
+      "width": 620,
+      "height": 310,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "beside-seaside.jpg": {
+      "nodeIds": [
+        "beside-seaside"
+      ],
+      "sourceUrl": "https://cdn.balnibarbi.com/restaurant.balnibarbi.com/shops/upload/beside_seaside_main_01.png",
+      "sha256": "fc82e8b991b73e5e64db59b38aa49fe738b04e7176fffc4a2651cfae2f6a7240",
+      "bytes": 32862,
+      "width": 620,
+      "height": 335,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "terrace-dining-tango.jpg": {
+      "nodeIds": [
+        "terrace-dining-tango"
+      ],
+      "sourceUrl": "https://www.tango-tpt.com/wp-content/uploads/2023/09/propose_garden.jpg",
+      "sha256": "8c64db04b3c21fca9cd655535b9bbf2345e3e2b209cd945fadc9098cdcc3e051",
+      "bytes": 42064,
+      "width": 620,
+      "height": 322,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "meiji-jingu-torii.jpg": {
+      "nodeIds": [
+        "meiji-jingu"
+      ],
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meiji-jingu_torii.JPG",
+      "sha256": "54a3bbf6b6caf4c139702bcecd19f07fdfc424ad237ce81548fce4bc744f7fe8",
+      "bytes": 42180,
+      "width": 620,
+      "height": 465,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "nezu-shrine.jpg": {
+      "nodeIds": [
+        "nezu-shrine"
+      ],
+      "sourceUrl": "https://nedujinja.or.jp/wp-content/uploads/2023/10/otomeinari-1024x576.jpg",
+      "sha256": "69699e9adfbae93901229eb04eadaefd751db3cbab0c8134eac0d07c8d92abae",
+      "bytes": 40639,
+      "width": 620,
+      "height": 348,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "hagi-cafe.jpg": {
+      "nodeIds": [
+        "hagi-cafe"
+      ],
+      "sourceUrl": "https://hagiso.com/wp-content/uploads/2022/11/HAGISO_cafe04-1024x683.jpg",
+      "sha256": "c8496088c60df989e2ebd1ed1214883c03579fc7bb4ccb20082d89e2dbec9fbd",
+      "bytes": 34039,
+      "width": 620,
+      "height": 413,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "yuyake-dandan.jpg": {
+      "nodeIds": [
+        "yuyake-dandan"
+      ],
+      "sourceUrl": "https://artsandculture.google.com/asset/yuyake-dandan-sunset-staircase-in-yanaka/DAFnoaBdxe2WFQ?hl=en",
+      "sha256": "6142e333901aa94fa33dc33aee69bfe714fe027a941f96df54c37a71921736c7",
+      "bytes": 44326,
+      "width": 500,
+      "height": 889,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "kamachiku-nezu.jpg": {
+      "nodeIds": [
+        "kamachiku-nezu"
+      ],
+      "sourceUrl": "https://kamachiku.com/wp-content/uploads/2025/07/IMG_3305.jpg",
+      "sha256": "f88c42d2ac847782e5c75684276df96978ae173e86c83042d1d1e9b352e5e0bf",
+      "bytes": 42635,
+      "width": 720,
+      "height": 540,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "kotokuin-great-buddha.jpg": {
+      "nodeIds": [
+        "kotokuin-great-buddha"
+      ],
+      "sourceUrl": "http://www.kotoku-in.jp/img/ogp.jpg",
+      "sha256": "b9fd0cbac7beddd9c2216481f38f657adcda3d13ef40689a9b4a5127bcd5026c",
+      "bytes": 34487,
+      "width": 720,
+      "height": 450,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "hasedera-kamakura.jpg": {
+      "nodeIds": [
+        "hasedera-kamakura"
+      ],
+      "sourceUrl": "https://www.hasedera.jp/common/img/guide/guide-01.jpg",
+      "sha256": "88bf739b2722a530d61544765e159d7ffa6867fe3589f837cc82d8486109fa0e",
+      "bytes": 49673,
+      "width": 720,
+      "height": 480,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "kamakura-matsubaraan.jpg": {
+      "nodeIds": [
+        "kamakura-matsubaraan"
+      ],
+      "sourceUrl": "https://matsubara-an.com/shops/img/kamakura/g02_b.jpg",
+      "sha256": "a9383ebcd3c761e4ec414ba4375e004b6e0ce2eaf255374cd761a01060cffc7b",
+      "bytes": 38992,
+      "width": 620,
+      "height": 413,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "bills-shichirigahama.jpg": {
+      "nodeIds": [
+        "bills-shichirigahama"
+      ],
+      "sourceUrl": "https://cdn.sanity.io/images/u58h7yn7/production/fb09f1f36d188e15819d4169daf5c2435acd8da6-1920x1200.jpg",
+      "sha256": "352df2fe9242cf9311720e18ea45d95ee0001040bc2c1495ed83489b1b10ac65",
+      "bytes": 35154,
+      "width": 620,
+      "height": 387,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "inamuragasaki-sunset-1.jpg": {
+      "nodeIds": [
+        "inamuragasaki-park",
+        "inamuragasaki-light-meal"
+      ],
+      "sourceUrl": "https://www.trip-kamakura.com/img_data/kaiteki_kamakura_topic_24_content_topic_68_0.jpg",
+      "sha256": "41ada695e4d341e9819ce584c7469e6f31b01c8b98cff364f205f065c293f8b3",
+      "bytes": 50763,
+      "width": 1000,
+      "height": 666,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "inamuragasaki-sunset-2.jpg": {
+      "nodeIds": [
+        "inamuragasaki-park"
+      ],
+      "sourceUrl": "https://www.trip-kamakura.com/img_data/kaiteki_kamakura_topic_24_content_topic_68_1.jpg",
+      "sha256": "4810489446bdc35054435ce71b08cfcb105a20cb8806ba34074e43bee9704977",
+      "bytes": 29991,
+      "width": 820,
+      "height": 546,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "inamuragasaki-fuji.jpg": {
+      "nodeIds": [
+        "inamuragasaki-park"
+      ],
+      "sourceUrl": "https://www.trip-kamakura.com/img_data/kaiteki_kamakura_topic_24_content_topic_68_2.jpg",
+      "sha256": "f9d5e725afaf99ce94dbb54afc0612a546ceee85e69c2942d8e918d48b9f6589",
+      "bytes": 42751,
+      "width": 720,
+      "height": 480,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "windera-cafe-shichirigahama.jpg": {
+      "nodeIds": [
+        "windera-cafe-shichirigahama"
+      ],
+      "sourceUrl": "https://windera.jp/cafe/wp-content/themes/wp-norizo/common/images/main_visual.webp",
+      "sha256": "a66ac186f9e406d86d01788520a7e0b10b833d06a52d1680d612bd50019f3fea",
+      "bytes": 50113,
+      "width": 720,
+      "height": 540,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "loncafe-enoshima.jpg": {
+      "nodeIds": [
+        "loncafe-enoshima"
+      ],
+      "sourceUrl": "https://loncafe.jp/images/topimage002.jpg",
+      "sha256": "8f091cd87508903cd762669eaa105509056beb143d6d7659611b04bb0e90ec38",
+      "bytes": 43928,
+      "width": 720,
+      "height": 414,
+      "aiGenerated": false,
+      "hasWatermark": false
+    },
+    "sangosho-honten.jpg": {
+      "nodeIds": [
+        "sangosho-honten"
+      ],
+      "sourceUrl": "https://sangosho.net/wp-content/uploads/2023/06/ギャラリー本店外観２-1024x682.jpg",
+      "sha256": "77b4eb44fc41a6f3ed56f570378a2c5a69bca3974ad4a9464e53ae472686ed6b",
+      "bytes": 35826,
+      "width": 620,
+      "height": 413,
+      "aiGenerated": false,
+      "hasWatermark": false
+    }
+  }
+}

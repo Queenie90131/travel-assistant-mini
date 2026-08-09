@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "module": "Preserve",
+    "noEmit": true,
+    "types": ["node", "miniprogram-api-typings", "vitest/globals"],
+    "allowJs": true,
+    "checkJs": false
+  },
+  "include": ["src/**/*.ts", "tests/**/*.ts", "tools/**/*.mjs", "vitest.config.ts"]
+}

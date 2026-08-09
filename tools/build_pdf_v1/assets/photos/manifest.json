@@ -1,0 +1,44 @@
+[
+  {
+    "file": "asakusa-kaminarimon.jpg",
+    "caption": "雷门与大灯笼：到浅草先认准这张脸，但不要只拍正中游客照。",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kaminarimon_(outer_gate),_Sensoji_Temple,_Akakusa,_Tokyo.jpg",
+    "credit": "Daderot / Wikimedia Commons, public domain",
+    "kind": "real_photo"
+  },
+  {
+    "file": "meiji-jingu-torii.jpg",
+    "caption": "明治神宫南参道鸟居：用人作比例，树林的尺度会更明显。",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Meiji-jingu_torii.JPG",
+    "credit": "Harajuku / Wikimedia Commons, public domain",
+    "kind": "real_photo"
+  },
+  {
+    "file": "yuyake-dandan.jpg",
+    "caption": "夕阳阶梯参考：顶端向下拍，台阶是天然引导线。",
+    "source_url": "https://artsandculture.google.com/asset/yuyake-dandan-sunset-staircase-in-yanaka/DAFnoaBdxe2WFQ?hl=en",
+    "credit": "LEE Kah Hui / Google Arts & Culture",
+    "kind": "real_photo_reference"
+  },
+  {
+    "file": "inamuragasaki-sunset-1.jpg",
+    "caption": "稻村崎官方夕景样例：先拍橙色海面，再等日落后的粉蓝余晖。",
+    "source_url": "https://www.trip-kamakura.com/img_data/kaiteki_kamakura_topic_24_content_topic_68_0.jpg",
+    "credit": "镰仓市观光协会",
+    "kind": "real_photo"
+  },
+  {
+    "file": "inamuragasaki-sunset-2.jpg",
+    "caption": "稻村崎官方夕景样例：高台观景面比下到湿滑礁石更安全。",
+    "source_url": "https://www.trip-kamakura.com/img_data/kaiteki_kamakura_topic_24_content_topic_68_1.jpg",
+    "credit": "镰仓市观光协会",
+    "kind": "real_photo"
+  },
+  {
+    "file": "inamuragasaki-fuji.jpg",
+    "caption": "晴朗通透时，稻村崎可把七里滨、江之岛和富士山收进同一画面。",
+    "source_url": "https://www.trip-kamakura.com/img_data/kaiteki_kamakura_topic_24_content_topic_68_2.jpg",
+    "credit": "镰仓市观光协会",
+    "kind": "real_photo"
+  }
+]

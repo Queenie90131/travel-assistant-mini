@@ -1,0 +1,9 @@
+{
+  "desc": "旅行助手页面索引",
+  "rules": [
+    {
+      "action": "disallow",
+      "page": "*"
+    }
+  ]
+}

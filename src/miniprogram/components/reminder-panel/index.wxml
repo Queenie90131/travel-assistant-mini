@@ -1,0 +1,10 @@
+<view class="reminder-panel">
+  <view wx:for="{{reminders}}" wx:key="id" class="reminder reminder--{{item.kind}}">
+    <text class="reminder-label">{{item.kind === 'user-note' ? '我的备注' : '行程提醒'}}</text>
+    <text class="reminder-copy">{{item.content}}</text>
+    <view wx:if="{{item.kind === 'user-note'}}" class="note-actions">
+      <button data-id="{{item.noteId}}" bindtap="edit">修改</button>
+      <button data-id="{{item.noteId}}" bindtap="remove">删除</button>
+    </view>
+  </view>
+</view>

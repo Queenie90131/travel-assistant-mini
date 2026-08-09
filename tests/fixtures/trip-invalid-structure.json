@@ -1,0 +1,25 @@
+{
+  "manifest": {
+    "tripId": "invalid-structure",
+    "dayIds": ["d1"],
+    "nodeIds": ["missing-node"]
+  },
+  "days": [
+    {
+      "id": "d1",
+      "walking": { "distanceKm": -1, "estimatedSteps": 0, "longestOutdoorSegmentMinutes": 31 },
+      "variants": {
+        "main": {
+          "id": "main",
+          "timeline": [{ "id": "entry-1", "nodeId": "missing-node" }],
+          "route": {
+            "stops": ["missing-node"],
+            "segments": [{ "id": "s1", "fromNodeId": "missing-node", "toNodeId": "also-missing", "straightLineKm": -4 }]
+          }
+        },
+        "heat": { "extends": "missing-variant", "timeline": [], "route": { "stops": [], "segments": [] } }
+      }
+    }
+  ],
+  "nodes": {}
+}

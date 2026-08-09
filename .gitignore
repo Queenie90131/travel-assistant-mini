@@ -1,0 +1,6 @@
+.DS_Store
+.venv-pdf/
+node_modules/
+dist/
+__pycache__/
+*.py[cod]

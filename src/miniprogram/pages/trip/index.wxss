@@ -1,0 +1,15 @@
+.trip-page { min-height: 100vh; padding-bottom: 90rpx; background: var(--color-paper); }
+.trip-cover { padding: 58rpx 34rpx 48rpx; background: var(--color-ink); color: var(--color-inverse); }
+.cover-title, .cover-date, .cover-copy { display: block; }
+.cover-title { font-size: 52rpx; font-weight: 800; line-height: 1.15; }
+.cover-date { margin-top: 20rpx; color: var(--color-sun); font-size: 24rpx; font-weight: 800; }
+.cover-copy { max-width: 590rpx; margin-top: 26rpx; color: var(--color-border-strong); font-size: 25rpx; line-height: 1.6; }
+.days-list { display: flex; flex-direction: column; gap: 24rpx; padding: 30rpx; }
+.day-sheet { width: 100%; margin: 0; padding: 30rpx; border-radius: 24rpx; background: var(--color-surface); color: var(--color-ink); text-align: left; box-shadow: 0 16rpx 42rpx var(--color-shadow-soft); }
+.day-sheet-head, .walking-row { display: flex; justify-content: space-between; align-items: center; }
+.day-date { color: var(--color-accent); font-size: 21rpx; font-weight: 800; }
+.day-arrow { color: var(--color-muted); font-size: 21rpx; }
+.day-sheet-title { display: block; margin-top: 16rpx; font-size: 35rpx; font-weight: 800; line-height: 1.25; }
+.walking-row { margin-top: 26rpx; padding: 18rpx 20rpx; border-radius: 14rpx; background: var(--color-sun); font-size: 23rpx; font-weight: 800; }
+.day-highlights { display: flex; flex-wrap: wrap; gap: 10rpx; margin-top: 18rpx; }
+.day-highlights text { padding: 7rpx 12rpx; border-radius: 999rpx; background: var(--color-chip); color: var(--color-note-text); font-size: 20rpx; }

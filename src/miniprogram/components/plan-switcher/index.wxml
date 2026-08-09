@@ -1,0 +1,4 @@
+<view class="switcher" role="tablist">
+  <button class="switch-button {{selected === 'map' ? 'is-active' : ''}}" data-view="map" bindtap="select">地图</button>
+  <button class="switch-button {{selected === 'timeline' ? 'is-active' : ''}}" data-view="timeline" bindtap="select">时间轴</button>
+</view>

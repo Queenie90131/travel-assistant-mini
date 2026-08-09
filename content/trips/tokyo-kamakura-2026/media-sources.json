@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "1.0.0",
+  "items": [
+    {
+      "filename": "grand-hyatt-tokyo.jpg",
+      "nodeIds": ["grand-hyatt-tokyo"],
+      "sourceUrl": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2014/09/21/1712/TYOGH-P465-Lobby.jpg/TYOGH-P465-Lobby.16x9.jpg?imwidth=1200"
+    },
+    {
+      "filename": "asakusa-sushi-ken.jpg",
+      "nodeIds": ["asakusa-sushi-ken"],
+      "sourceUrl": "https://www.asakusa-sushiken.com/img/photo_image1.jpg"
+    },
+    {
+      "filename": "asakusa-culture-center.jpg",
+      "nodeIds": ["asakusa-culture-center"],
+      "sourceUrl": "https://www.city.taito.lg.jp/bunka_kanko/kankoinfo/info/oyakudachi/kankocenter/a-tic-gaiyo.images/IMGP1077.JPG"
+    },
+    {
+      "filename": "asakusa-kaminarimon.jpg",
+      "nodeIds": ["sensoji"],
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaminarimon_(outer_gate),_Sensoji_Temple,_Akakusa,_Tokyo.jpg",
+      "localSource": "tools/build_pdf_v1/assets/photos/asakusa-kaminarimon.jpg"
+    },
+    {
+      "filename": "tokyo-cruise.jpg",
+      "nodeIds": ["tokyo-cruise-asakusa-odaiba"],
+      "sourceUrl": "https://www.suijobus.co.jp/wp/wp-content/uploads/2016/05/link-ship.jpg"
+    },
+    {
+      "filename": "odaiba-seaside-park.jpg",
+      "nodeIds": ["odaiba-seaside-park"],
+      "sourceUrl": "https://www.tptc.co.jp/cms/tptc/park/pages/images/01_02/img_slider2_10.jpg"
+    },
+    {
+      "filename": "beside-seaside.jpg",
+      "nodeIds": ["beside-seaside"],
+      "sourceUrl": "https://cdn.balnibarbi.com/restaurant.balnibarbi.com/shops/upload/beside_seaside_main_01.png"
+    },
+    {
+      "filename": "terrace-dining-tango.jpg",
+      "nodeIds": ["terrace-dining-tango"],
+      "sourceUrl": "https://www.tango-tpt.com/wp-content/uploads/2023/09/propose_garden.jpg"
+    },
+    {
+      "filename": "meiji-jingu-torii.jpg",
+      "nodeIds": ["meiji-jingu"],
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meiji-jingu_torii.JPG",
+      "localSource": "tools/build_pdf_v1/assets/photos/meiji-jingu-torii.jpg"
+    },
+    {
+      "filename": "nezu-shrine.jpg",
+      "nodeIds": ["nezu-shrine"],
+      "sourceUrl": "https://nedujinja.or.jp/wp-content/uploads/2023/10/otomeinari-1024x576.jpg"
+    },
+    {
+      "filename": "hagi-cafe.jpg",
+      "nodeIds": ["hagi-cafe"],
+      "sourceUrl": "https://hagiso.com/wp-content/uploads/2022/11/HAGISO_cafe04-1024x683.jpg"
+    },
+    {
+      "filename": "yuyake-dandan.jpg",
+      "nodeIds": ["yuyake-dandan"],
+      "sourceUrl": "https://artsandculture.google.com/asset/yuyake-dandan-sunset-staircase-in-yanaka/DAFnoaBdxe2WFQ?hl=en",
+      "localSource": "tools/build_pdf_v1/assets/photos/yuyake-dandan.jpg"
+    },
+    {
+      "filename": "kamachiku-nezu.jpg",
+      "nodeIds": ["kamachiku-nezu"],
+      "sourceUrl": "https://kamachiku.com/wp-content/uploads/2025/07/IMG_3305.jpg"
+    },
+    {
+      "filename": "kotokuin-great-buddha.jpg",
+      "nodeIds": ["kotokuin-great-buddha"],
+      "sourceUrl": "http://www.kotoku-in.jp/img/ogp.jpg"
+    },
+    {
+      "filename": "hasedera-kamakura.jpg",
+      "nodeIds": ["hasedera-kamakura"],
+      "sourceUrl": "https://www.hasedera.jp/common/img/guide/guide-01.jpg"
+    },
+    {
+      "filename": "kamakura-matsubaraan.jpg",
+      "nodeIds": ["kamakura-matsubaraan"],
+      "sourceUrl": "https://matsubara-an.com/shops/img/kamakura/g02_b.jpg"
+    },
+    {
+      "filename": "bills-shichirigahama.jpg",
+      "nodeIds": ["bills-shichirigahama"],
+      "sourceUrl": "https://cdn.sanity.io/images/u58h7yn7/production/fb09f1f36d188e15819d4169daf5c2435acd8da6-1920x1200.jpg"
+    },
+    {
+      "filename": "inamuragasaki-sunset-1.jpg",
+      "nodeIds": ["inamuragasaki-park", "inamuragasaki-light-meal"],
+      "sourceUrl": "https://www.trip-kamakura.com/img_data/kaiteki_kamakura_topic_24_content_topic_68_0.jpg",
+      "localSource": "tools/build_pdf_v1/assets/photos/inamuragasaki-sunset-1.jpg"
+    },
+    {
+      "filename": "inamuragasaki-sunset-2.jpg",
+      "nodeIds": ["inamuragasaki-park"],
+      "sourceUrl": "https://www.trip-kamakura.com/img_data/kaiteki_kamakura_topic_24_content_topic_68_1.jpg",
+      "localSource": "tools/build_pdf_v1/assets/photos/inamuragasaki-sunset-2.jpg"
+    },
+    {
+      "filename": "inamuragasaki-fuji.jpg",
+      "nodeIds": ["inamuragasaki-park"],
+      "sourceUrl": "https://www.trip-kamakura.com/img_data/kaiteki_kamakura_topic_24_content_topic_68_2.jpg",
+      "localSource": "tools/build_pdf_v1/assets/photos/inamuragasaki-fuji.jpg"
+    },
+    {
+      "filename": "windera-cafe-shichirigahama.jpg",
+      "nodeIds": ["windera-cafe-shichirigahama"],
+      "sourceUrl": "https://windera.jp/cafe/wp-content/themes/wp-norizo/common/images/main_visual.webp"
+    },
+    {
+      "filename": "loncafe-enoshima.jpg",
+      "nodeIds": ["loncafe-enoshima"],
+      "sourceUrl": "https://loncafe.jp/images/topimage002.jpg"
+    },
+    {
+      "filename": "sangosho-honten.jpg",
+      "nodeIds": ["sangosho-honten"],
+      "sourceUrl": "https://sangosho.net/wp-content/uploads/2023/06/ギャラリー本店外観２-1024x682.jpg"
+    }
+  ]
+}

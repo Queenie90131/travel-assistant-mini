@@ -1,0 +1,15 @@
+<view class="trip-page">
+  <view class="trip-cover">
+    <text class="cover-title">{{title}}</text>
+    <text class="cover-date">{{dateRange}}</text>
+    <text class="cover-copy">先比较每天的迁移和步行，再决定要不要调整节奏。</text>
+  </view>
+  <view class="days-list">
+    <button wx:for="{{days}}" wx:key="id" class="day-sheet" data-id="{{item.id}}" bindtap="openDay">
+      <view class="day-sheet-head"><text class="day-date">{{item.date}}</text><text class="day-arrow">查看路线 →</text></view>
+      <text class="day-sheet-title">{{item.title}}</text>
+      <view class="walking-row"><text>{{item.distanceKm}} km</text><text>约 {{item.estimatedSteps}} 步</text></view>
+      <view class="day-highlights"><text wx:for="{{item.highlights}}" wx:key="*this">{{item}}</text></view>
+    </button>
+  </view>
+</view>

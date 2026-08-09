@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-08-06T21:45:00+08:00",
+  "title": "Design System: 旅行助手 C1 新江户手账",
+  "extensions": {
+    "colorMeta": {
+      "route-navy": { "role": "primary", "displayName": "路线夜蓝", "canonical": "#17324d" },
+      "bay-teal": { "role": "secondary", "displayName": "东京湾青", "canonical": "#087f80" },
+      "pin-coral": { "role": "tertiary", "displayName": "地点珊瑚", "canonical": "#ed625c" },
+      "sun-yellow": { "role": "tertiary", "displayName": "柚子阳光", "canonical": "#f5bd42" },
+      "travel-paper": { "role": "neutral", "displayName": "冷调旅行纸", "canonical": "#eef4ef" },
+      "warm-white": { "role": "neutral", "displayName": "暖白相纸", "canonical": "#fffaf0" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "旅程开场", "purpose": "登录页唯一的主张标题。" },
+      "headline": { "displayName": "地点与每日主题", "purpose": "每日页和详情页主标题。" },
+      "body": { "displayName": "行动正文", "purpose": "提醒、地点简介和地址。" },
+      "label": { "displayName": "扫读标签", "purpose": "类别、状态、路线号和按钮。" }
+    },
+    "shadows": [
+      { "name": "paper-light", "value": "0 18rpx 44rpx rgba(23,50,77,.08)", "purpose": "详情行动卡。" },
+      { "name": "glass-entry", "value": "0 24rpx 64rpx rgba(23,50,77,.16)", "purpose": "登录页玻璃输入面板。" },
+      { "name": "ticket-deep", "value": "0 34rpx 90rpx rgba(0,0,0,.28)", "purpose": "深色欢迎页上的票券。" }
+    ],
+    "motion": [
+      { "name": "tap", "value": "transform scale(.98)", "purpose": "短促触控反馈；减少动画时关闭。" },
+      { "name": "welcome-progress", "value": "1.1s cubic-bezier(.22,.8,.28,1)", "purpose": "欢迎页唯一的主要过渡动画。" }
+    ],
+    "breakpoints": [
+      { "name": "compact-phone", "value": "320px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "页面唯一主动作，夜蓝胶囊按钮。",
+      "html": "<button class=\"ds-btn-primary\">开启我的旅程</button>",
+      "css": ".ds-btn-primary { height: 47px; padding: 0 24px; border: 0; border-radius: 999px; background: #17324d; color: #fffaf0; font: 700 15px/47px -apple-system, BlinkMacSystemFont, sans-serif; box-shadow: 0 7px 15px rgba(23,50,77,.22); transition: transform .16s ease-out; } .ds-btn-primary:hover { background: #203f5d; } .ds-btn-primary:focus-visible { outline: 3px solid rgba(8,127,128,.3); outline-offset: 2px; } .ds-btn-primary:active { transform: scale(.98); }"
+    },
+    {
+      "name": "Editorial Card",
+      "kind": "card",
+      "refersTo": "card-editorial",
+      "description": "暖白旅行纸上的清晰信息分组。",
+      "html": "<article class=\"ds-card\"><h3>当日路线</h3><p>编号看地点，青色线看方向。</p></article>",
+      "css": ".ds-card { max-width: 320px; padding: 24px; border-radius: 14px; background: #fffaf0; color: #17324d; box-shadow: 0 9px 22px rgba(23,50,77,.08); font-family: -apple-system, BlinkMacSystemFont, sans-serif; } .ds-card h3 { margin: 0 0 8px; font-size: 19px; } .ds-card p { margin: 0; color: #526b68; font-size: 14px; line-height: 1.55; }"
+    },
+    {
+      "name": "Route Pin",
+      "kind": "custom",
+      "description": "地图地点编号针，始终和青色路线区分。",
+      "html": "<span class=\"ds-route-pin\">2</span>",
+      "css": ".ds-route-pin { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border: 3px solid #fffaf0; border-radius: 50%; background: #ed625c; color: #fff; font: 800 13px/1 -apple-system, sans-serif; box-shadow: 0 5px 11px rgba(23,50,77,.18); }"
+    },
+    {
+      "name": "Travel Note Field",
+      "kind": "input",
+      "refersTo": "input-primary",
+      "description": "白底、可见边框和青色聚焦环。",
+      "html": "<label class=\"ds-field\">我的备注<input value=\"日落前一小时到\"></label>",
+      "css": ".ds-field { display: grid; gap: 9px; color: #17324d; font: 700 14px/1.4 -apple-system, sans-serif; } .ds-field input { height: 47px; padding: 0 14px; border: 1px solid #8aa4a0; border-radius: 9px; background: #fff; color: #17324d; font: 400 15px/1.4 -apple-system, sans-serif; } .ds-field input:focus { border-color: #087f80; outline: 3px solid rgba(8,127,128,.14); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "朋友递来的新江户路线手账",
+    "overview": "明亮的东京湾配色和杂志手账留白服务于现场行动；品牌感藏在路线、票券和克制透明层中。",
+    "keyCharacteristics": ["行动优先", "地图信息分层", "真实地点摄影", "克制液态玻璃"],
+    "rules": [
+      { "name": "地图双语法则", "body": "珊瑚回答地点，青色回答路线。", "section": "colors" },
+      { "name": "玻璃限额法则", "body": "同一屏最多一个主要玻璃容器。", "section": "elevation" },
+      { "name": "主题边界法则", "body": "页面只消费语义变量；主题不能改变提醒、路线、详情事实或失败态。", "section": "components" }
+    ],
+    "dos": ["把亮点、步行量和提醒放在路线视角前", "弱网先显示文字与地址"],
+    "donts": ["不要把长交通标签叠在地图线上", "不要把 Mock 内容描述成正式东京事实"]
+  }
+}

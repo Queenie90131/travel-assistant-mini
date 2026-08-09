@@ -1,0 +1,8 @@
+.search-page { min-height: 100vh; padding: 40rpx 30rpx 90rpx; box-sizing: border-box; background: var(--color-paper); }
+.search-title { display: block; color: var(--color-ink); font-size: 46rpx; font-weight: 800; }
+.search-input { height: 92rpx; margin-top: 26rpx; padding: 0 26rpx; border: 2rpx solid var(--color-input-border); border-radius: 20rpx; background: var(--color-surface); color: var(--color-ink); font-size: 27rpx; box-sizing: border-box; }
+.empty-copy { display: block; margin-top: 30rpx; color: var(--color-muted); font-size: 24rpx; }
+.result-row { display: flex; justify-content: space-between; align-items: center; width: 100%; margin: 20rpx 0 0; padding: 26rpx; border-radius: 18rpx; background: var(--color-surface); color: var(--color-ink); text-align: left; box-shadow: 0 12rpx 34rpx var(--color-shadow-soft); }
+.result-title, .result-region { display: block; }
+.result-title { font-size: 27rpx; font-weight: 800; }
+.result-region { margin-top: 7rpx; color: var(--color-muted); font-size: 21rpx; }

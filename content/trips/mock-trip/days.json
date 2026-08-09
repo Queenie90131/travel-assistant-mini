@@ -1,0 +1,68 @@
+[
+  {
+    "id": "d1",
+    "date": "2026-08-18",
+    "title": "花园与海风",
+    "highlights": ["城市绿洲", "水上交通", "轻松摄影"],
+    "reminders": ["午后注意补水", "水上交通提前确认班次"],
+    "walking": { "distanceKm": 5.8, "estimatedSteps": 8200, "longestOutdoorSegmentMinutes": 25 },
+    "variants": {
+      "main": {
+        "id": "main",
+        "timeline": [
+          { "id": "t1", "nodeId": "hotel", "startsAt": "12:30" },
+          { "id": "t2", "nodeId": "breakfast", "startsAt": "13:00" },
+          { "id": "t3", "nodeId": "metro", "startsAt": "14:00" },
+          { "id": "t4", "nodeId": "garden", "startsAt": "14:30" },
+          { "id": "t5", "nodeId": "boat", "startsAt": "16:00" }
+        ],
+        "route": {
+          "stops": ["hotel", "breakfast", "metro", "garden", "boat"],
+          "segments": [
+            { "id": "s1", "fromNodeId": "hotel", "toNodeId": "breakfast", "mode": "walk", "straightLineKm": 0.4, "practicalMinutes": { "min": 8, "max": 10 }, "color": "coral" },
+            { "id": "s2", "fromNodeId": "breakfast", "toNodeId": "metro", "mode": "metro", "straightLineKm": 5.2, "practicalMinutes": { "min": 25, "max": 30 }, "color": "teal" },
+            { "id": "s3", "fromNodeId": "metro", "toNodeId": "garden", "mode": "walk", "straightLineKm": 0.5, "practicalMinutes": { "min": 10, "max": 12 }, "color": "sun" },
+            { "id": "s4", "fromNodeId": "garden", "toNodeId": "boat", "mode": "boat", "straightLineKm": 2.8, "practicalMinutes": { "min": 20, "max": 25 }, "color": "teal" }
+          ]
+        }
+      },
+      "heat": {
+        "id": "heat",
+        "extends": "main",
+        "timeline": [],
+        "route": { "stops": [], "segments": [] },
+        "replacedEntryIds": []
+      },
+      "rain": {
+        "id": "rain",
+        "extends": "main",
+        "timeline": [],
+        "route": { "stops": [], "segments": [] },
+        "replacedEntryIds": []
+      }
+    }
+  },
+  {
+    "id": "d2",
+    "date": "2026-08-19",
+    "title": "慢走旧街区",
+    "highlights": ["社区散步", "本地咖啡"],
+    "reminders": ["户外单段控制在30分钟内"],
+    "walking": { "distanceKm": 4.2, "estimatedSteps": 6100, "longestOutdoorSegmentMinutes": 20 },
+    "variants": {
+      "main": {
+        "id": "main",
+        "timeline": [
+          { "id": "t6", "nodeId": "hotel", "startsAt": "12:30" },
+          { "id": "t7", "nodeId": "garden", "startsAt": "14:00" }
+        ],
+        "route": {
+          "stops": ["hotel", "garden"],
+          "segments": [
+            { "id": "s5", "fromNodeId": "hotel", "toNodeId": "garden", "mode": "metro", "straightLineKm": 6.1, "practicalMinutes": { "min": 30, "max": 35 }, "color": "coral" }
+          ]
+        }
+      }
+    }
+  }
+]

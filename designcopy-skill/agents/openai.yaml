@@ -1,0 +1,4 @@
+interface:
+  display_name: "designCopy — Website Design Library"
+  short_description: "Extract and recommend website design systems"
+  default_prompt: "Use $designcopy-skill to extract, compare, or recommend a visual design system before building UI."

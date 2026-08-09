@@ -1,0 +1,6 @@
+<view class="search-page">
+  <text class="search-title">想找什么？</text>
+  <input class="search-input" value="{{query}}" placeholder="搜索地点、餐厅、交通和备注" bindinput="search" focus></input>
+  <text wx:if="{{query && !results.length}}" class="empty-copy">没找到。换个简称，或者直接搜区域名。</text>
+  <button wx:for="{{results}}" wx:key="id" class="result-row" data-id="{{item.id}}" bindtap="openResult"><view><text class="result-title">{{item.title}}</text><text class="result-region">{{item.region}}</text></view><text>→</text></button>
+</view>

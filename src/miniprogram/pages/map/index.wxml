@@ -1,0 +1,6 @@
+<view class="map-page">
+  <view class="map-head"><view><text class="map-title">{{title}}</text><text class="map-help">地图只看方位和迁移，细节放在下方。</text></view><view class="day-control"><button wx:for="{{dayTabs}}" wx:key="id" class="{{selectedDay === item.id ? 'is-active' : ''}}" data-id="{{item.id}}" bindtap="selectDay">{{item.label}}</button></view></view>
+  <map class="native-map" latitude="{{latitude}}" longitude="{{longitude}}" markers="{{markers}}" polyline="{{polyline}}" scale="11" show-location></map>
+  <view class="place-index"><view wx:for="{{places}}" wx:key="number"><text>{{item.number}}</text>{{item.title}}</view></view>
+  <view class="segment-list"><text class="segment-title">路线分段</text><view wx:for="{{segments}}" wx:key="code" class="segment-row"><text class="segment-code">{{item.code}}</text><view><text class="segment-name">{{item.from}} → {{item.to}}</text><text class="segment-meta">{{item.mode}} · 直线 {{item.distance}} km · {{item.duration}} 分</text></view></view></view>
+</view>

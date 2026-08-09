@@ -1,0 +1,74 @@
+<view class="detail-page">
+  <hero-gallery heroes="{{detail.heroes}}"></hero-gallery>
+
+  <view class="detail-body">
+    <view class="title-row"><view><text class="kind-label">{{detail.kind}}</text><text class="detail-title">{{detail.title}}</text></view><text class="verified">已核验</text></view>
+
+    <view class="notice-block">
+      <text class="block-title">先看提醒</text>
+      <text class="notice-copy">{{noticeText}}</text>
+    </view>
+
+    <view class="facts-block">
+      <text class="block-title">营业与执行</text>
+      <node-facts facts="{{detail.facts}}"></node-facts>
+    </view>
+
+    <view class="execution-block">
+      <text class="block-title">实用信息</text>
+      <view wx:for="{{detail.executionFacts}}" wx:key="label" class="execution-row">
+        <text class="execution-label">{{item.label}}</text>
+        <text class="execution-value">{{item.value}}</text>
+      </view>
+    </view>
+
+    <audio-guide available="{{detail.audio}}" status="{{audioStatus}}" bindplay="playAudio" bindclose="closeAudio"></audio-guide>
+
+    <view class="editorial-block">
+      <text class="block-title">为什么值得去</text>
+      <block wx:for="{{detail.summary}}" wx:key="index">
+        <text wx:if="{{item.type === 'paragraph'}}" class="paragraph">{{item.text}}</text>
+        <view wx:elif="{{item.type === 'bullets'}}" class="bullet-list"><text wx:for="{{item.items}}" wx:key="*this">· {{item}}</text></view>
+      </block>
+    </view>
+
+    <view wx:if="{{detail.photography}}" class="photography-block">
+      <text class="block-title">最佳拍摄点</text>
+      <image wx:if="{{detail.photography.referenceMedia}}" class="photo-reference" src="{{detail.photography.referenceMedia.localPath || detail.photography.referenceMedia.remoteUrl}}" mode="aspectFill"></image>
+      <view wx:for="{{detail.photography.bestSpots}}" wx:key="position" class="photo-spot">
+        <text class="photo-position">{{item.position}}</text>
+        <text class="photo-direction">{{item.direction}}</text>
+      </view>
+      <view class="photo-tip"><text class="photo-tip-label">最佳时间</text><text>{{detail.photography.bestTime}}</text></view>
+      <view class="photo-tip"><text class="photo-tip-label">手机怎么拍</text><text>{{detail.photography.phoneTip}}</text></view>
+      <view class="photo-tip photo-caution"><text class="photo-tip-label">注意</text><text>{{detail.photography.caution}}</text></view>
+    </view>
+
+    <view class="action-block">
+      <text class="block-title">地址与导航</text>
+      <text class="english-address">{{detail.actions.englishAddress}}</text>
+      <view class="action-grid">
+        <button bindtap="copyAddress">复制英文地址</button>
+        <button bindtap="openLocation">微信地图</button>
+        <button bindtap="copyGoogleMaps">复制 Google Maps</button>
+      </view>
+    </view>
+
+    <view class="source-block">
+      <text class="block-title">来源与核验</text>
+      <view wx:for="{{detail.sources}}" wx:key="id" class="source-row">
+        <text class="source-name">{{item.publisher}}</text>
+        <text class="source-meta">{{item.sourceType}} · {{item.checkedAt}}</text>
+        <text class="source-url">{{item.url}}</text>
+        <button class="source-copy" data-url="{{item.url}}" bindtap="copyExternalUrl">复制来源链接</button>
+      </view>
+    </view>
+
+    <view class="note-block">
+      <text class="block-title">我的备注</text>
+      <textarea class="note-input" value="{{noteContent}}" maxlength="300" placeholder="例如：拍完日落后去便利店买水" bindinput="noteInput"></textarea>
+      <button class="save-note" bindtap="saveNote">保存备注</button>
+      <view wx:for="{{savedNotes}}" wx:key="id" class="saved-note">{{item.content}}</view>
+    </view>
+  </view>
+</view>

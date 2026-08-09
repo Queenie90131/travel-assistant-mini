@@ -1,0 +1,8 @@
+.reminder-panel { display: flex; flex-direction: column; gap: 18rpx; }
+.reminder { padding: 24rpx 26rpx; border-radius: 18rpx; background: var(--color-warning-strong); }
+.reminder--user-note { background: var(--color-note); }
+.reminder-label { display: block; color: var(--color-warning-text); font-size: 20rpx; font-weight: 800; }
+.reminder--user-note .reminder-label { color: var(--color-accent-dark); }
+.reminder-copy { display: block; margin-top: 10rpx; color: var(--color-ink); font-size: 25rpx; line-height: 1.55; }
+.note-actions { display: flex; gap: 20rpx; margin-top: 14rpx; }
+.note-actions button { margin: 0; padding: 0; background: transparent; color: var(--color-accent-dark); font-size: 22rpx; font-weight: 700; line-height: 44rpx; }

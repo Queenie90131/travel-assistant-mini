@@ -1,0 +1,28 @@
+{
+  "id": "shin-edo-c1",
+  "schemaVersion": "1.0.0",
+  "tokens": {
+    "color": {
+      "paper": "#EEF4EF", "paper-warm": "#FFFAF0", "surface": "#FFFFFF", "surface-soft": "#F3F7F4",
+      "ink": "#17324D", "text": "#425D72", "muted": "#526B68", "subtle": "#60777D",
+      "accent": "#087F80", "accent-dark": "#08706F", "route": "#087F80", "pin": "#ED625C", "sun": "#F5BD42",
+      "water": "#9FD9D4", "land": "#DFE9CF", "map": "#E9EEE8", "border": "#DBE5E0", "border-strong": "#C9D7D2",
+      "glass": "rgba(255,255,255,.78)", "glass-border": "rgba(255,255,255,.72)", "overlay": "rgba(23,50,77,.72)",
+      "shadow-soft": "rgba(23,50,77,.08)", "shadow-medium": "rgba(23,50,77,.18)", "shadow-strong": "rgba(0,0,0,.28)",
+      "warning": "#FFF0C9", "warning-strong": "#FFF3D7", "warning-text": "#7B5C14",
+      "note": "#DCEEEA", "note-text": "#355C54", "chip": "#DCEBE3",
+      "coral-soft": "#FFE1DC", "coral-text": "#BD413D", "inverse": "#FFFAF0",
+      "input-border": "#9DB2AB", "focus-ring": "rgba(8,127,128,.14)",
+      "hotel": "#DFE5F2", "hotel-text": "#34527A", "food": "#FFE2DC", "food-text": "#A23E39",
+      "transport": "#D8ECE9", "attraction": "#E5EAD2", "attraction-text": "#526628", "activity": "#FFF0C7", "activity-text": "#805E0D",
+      "verified": "#DCEBE3", "verified-text": "#356455", "temple": "#ED8F69", "sea": "#72C7CC"
+    },
+    "typography": { "body": 16, "title": 28, "caption": 12 },
+    "spacing": { "xs": 4, "sm": 8, "md": 16, "lg": 24 },
+    "radius": { "card": 14, "button": 999 },
+    "elevation": { "card": "0 18rpx 44rpx rgba(23,50,77,.08)" },
+    "motion": { "fast": "160ms", "normal": "260ms" }
+  },
+  "assets": {},
+  "componentVariants": { "card": "glass-editorial", "navigation": "solid", "map": "illustrated-diagram" }
+}

@@ -1,0 +1,10 @@
+{
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "location-weather-bar": "/components/location-weather-bar/index",
+    "plan-switcher": "/components/plan-switcher/index",
+    "route-summary": "/components/route-summary/index",
+    "trip-timeline": "/components/timeline/index",
+    "reminder-panel": "/components/reminder-panel/index"
+  }
+}

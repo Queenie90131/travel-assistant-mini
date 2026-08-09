@@ -1,0 +1,34 @@
+{
+  "manifest": {
+    "schemaVersion": "1.0.0",
+    "tripId": "invalid-media",
+    "dayIds": ["d1"],
+    "nodeIds": ["food-1"]
+  },
+  "days": [
+    {
+      "id": "d1",
+      "walking": { "distanceKm": 1, "estimatedSteps": 1500, "longestOutdoorSegmentMinutes": 10 },
+      "variants": {
+        "main": {
+          "id": "main",
+          "timeline": [{ "id": "entry-1", "nodeId": "food-1", "startsAt": "12:00" }],
+          "route": { "stops": ["food-1"], "segments": [] }
+        }
+      }
+    }
+  ],
+  "nodes": {
+    "food-1": {
+      "id": "food-1",
+      "kind": "food",
+      "operationalSchedule": { "status": "unknown", "reason": "临行复核", "checkedAt": "2026-08-06" },
+      "heroMedia": [
+        { "id": "ai", "role": "hero", "aiGenerated": true, "hasWatermark": false, "sourceUrl": "https://example.com/ai", "alt": "AI图片" },
+        { "id": "watermark", "role": "hero", "aiGenerated": false, "hasWatermark": true, "sourceUrl": "https://example.com/watermark", "alt": "带水印图片" }
+      ],
+      "sourceRefs": [{ "id": "official", "url": "https://example.com", "checkedAt": "2026-08-06" }],
+      "verifiedAt": "2026-08-06"
+    }
+  }
+}

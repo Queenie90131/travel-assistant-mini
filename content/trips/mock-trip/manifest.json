@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0.0",
+  "tripId": "mock-trip",
+  "revision": 1,
+  "title": "东京海风试运行程",
+  "timezone": "Asia/Tokyo",
+  "startDate": "2026-08-18",
+  "endDate": "2026-08-19",
+  "defaultCity": {
+    "id": "tokyo",
+    "name": "东京",
+    "city": "Tokyo",
+    "address": "Tokyo, Japan",
+    "latitude": 35.6762,
+    "longitude": 139.6503
+  },
+  "welcomeCopy": "这位神仙级好友已经把路线替你捋顺了，放心出发。",
+  "weatherPolicy": { "heatThresholdC": 33, "rainConditions": ["rain", "heavy-rain"] },
+  "dayIds": ["d1", "d2"],
+  "nodeIds": ["hotel", "breakfast", "metro", "garden", "boat"],
+  "themeId": "wireframe",
+  "contentVerifiedAt": "2026-08-06"
+}

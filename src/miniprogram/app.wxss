@@ -1,0 +1,2 @@
+@import "./generated/theme.wxss";
+@import "./styles/semantic-theme.wxss";

@@ -1,0 +1,4 @@
+.switcher { display: grid; grid-template-columns: 1fr 1fr; padding: 6rpx; border-radius: 18rpx; background: var(--color-chip); }
+.switch-button { height: 70rpx; margin: 0; border-radius: 14rpx; background: transparent; color: var(--color-muted); font-size: 26rpx; font-weight: 700; line-height: 70rpx; }
+.switch-button.is-active { background: var(--color-ink); color: var(--color-inverse); box-shadow: 0 10rpx 24rpx var(--color-shadow-medium); }
+.switch-button:active { transform: scale(.98); }

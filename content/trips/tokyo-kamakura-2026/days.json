@@ -1,0 +1,648 @@
+[
+  {
+    "id": "d1",
+    "date": "2026-08-18",
+    "title": "浅草烟火气，坐船切进东京湾",
+    "highlights": [
+      "江户前午餐",
+      "浅草屋顶视角",
+      "水上巴士",
+      "台场蓝调",
+      "沿线海景晚餐"
+    ],
+    "reminders": [
+      "峰会后先吃一顿江户前寿司，再把浅草的屋顶视角、寺院与河岸串成三段短步行。傍晚用水上巴士完成全日最大迁移；晚餐落在台场回六本木的沿线，不再绕去新桥。",
+      "东京八月午后常高温高湿。浅草户外拆成 20–25 分钟三段；船班取消时改银座线 + 百合海鸥线，不额外加景点。",
+      "船班是临时运行：8/11 起看预约，8/18 15:30 再确认；停航就执行地铁备份。",
+      "浅草寺不是全天开放本堂；17:00 前完成参拜，纪念品也多在傍晚关门。",
+      "晚餐默认 BESIDE SEASIDE；想看东京塔才换 TANGO，并提前订露台/窗边请求。",
+      "水上巴士停航：浅草站乘银座线到新桥站，换百合海鸥线到台场，约 45–55 分。雷暴持续则取消台场海滨，直接回芝公园一带吃饭。"
+    ],
+    "walking": {
+      "distanceKm": 5.6,
+      "estimatedSteps": 8000,
+      "longestOutdoorSegmentMinutes": 25
+    },
+    "variants": {
+      "main": {
+        "id": "main",
+        "timeline": [
+          {
+            "id": "d1-t1",
+            "nodeId": "grand-hyatt-tokyo",
+            "startsAt": "12:30",
+            "note": "峰会结束｜回房换轻装。补水、防晒；午后不赶第一班车。"
+          },
+          {
+            "id": "d1-t2",
+            "nodeId": "d1-transport-1",
+            "startsAt": "12:50",
+            "note": "君悦 → 浅草。六本木站乘日比谷线至银座，换银座线至田原町/浅草；含步行约 40–45 分。"
+          },
+          {
+            "id": "d1-t3",
+            "nodeId": "asakusa-sushi-ken",
+            "startsAt": "13:35",
+            "note": "浅草すし贤｜午餐。13 贯午间握寿司；当天有生白虾、鸟贝、青花鱼可单点。"
+          },
+          {
+            "id": "d1-t4",
+            "nodeId": "asakusa-culture-center",
+            "startsAt": "14:40",
+            "note": "浅草文化观光中心 8F。免费、有空调和洗手间；先从高处理解仲见世与浅草寺方向。"
+          },
+          {
+            "id": "d1-t5",
+            "nodeId": "sensoji",
+            "startsAt": "15:05",
+            "note": "雷门—仲见世—浅草寺。户外 20–25 分钟后进冷气店休息；本堂 17:00 关闭。"
+          },
+          {
+            "id": "d1-t6",
+            "nodeId": "sensoji",
+            "startsAt": "16:10",
+            "note": "传法院通—隅田川。拍招牌、下町街景与晴空塔河景，不为排队店折返。"
+          },
+          {
+            "id": "d1-t7",
+            "nodeId": "tokyo-cruise-asakusa-odaiba",
+            "startsAt": "16:40",
+            "note": "浅草码头报到。17:30 为 8/17–21 临时班；出发前一周开放预约，当日 15:30 再查运行。"
+          },
+          {
+            "id": "d1-t8",
+            "nodeId": "tokyo-cruise-asakusa-odaiba",
+            "startsAt": "17:30",
+            "note": "TOKYO CRUISE → 台场。约 50–55 分、约 ¥2,000；船上看城市从下町切换到东京湾。"
+          },
+          {
+            "id": "d1-t9",
+            "nodeId": "odaiba-seaside-park",
+            "startsAt": "18:25",
+            "note": "台场海滨公园｜蓝调。先拍彩虹桥和东京塔方向；不横穿商场，不追第二机位。"
+          },
+          {
+            "id": "d1-t10",
+            "nodeId": "d1-transport-3",
+            "startsAt": "19:10",
+            "note": "台场 → 日之出/竹芝。百合海鸥线至竹芝或日之出，含步行约 25–30 分。"
+          },
+          {
+            "id": "d1-t11",
+            "nodeId": "beside-seaside",
+            "startsAt": "19:40",
+            "note": "BESIDE SEASIDE｜晚餐。默认方案：海边、路线顺、价格比景观高端餐厅温和。"
+          },
+          {
+            "id": "d1-t12",
+            "nodeId": "d1-transport-4",
+            "startsAt": "21:00",
+            "note": "回东京君悦酒店。步行至大门/汐留换大江户线至六本木；累了直接出租车。"
+          }
+        ],
+        "route": {
+          "stops": [
+            "grand-hyatt-tokyo",
+            "asakusa-sushi-ken",
+            "asakusa-culture-center",
+            "sensoji",
+            "tokyo-cruise-asakusa-odaiba",
+            "odaiba-seaside-park",
+            "beside-seaside"
+          ],
+          "segments": [
+            {
+              "id": "d1-s1",
+              "fromNodeId": "grand-hyatt-tokyo",
+              "toNodeId": "asakusa-sushi-ken",
+              "mode": "train",
+              "straightLineKm": 8.4,
+              "practicalMinutes": {
+                "min": 40,
+                "max": 45
+              },
+              "color": "teal"
+            },
+            {
+              "id": "d1-s2",
+              "fromNodeId": "asakusa-sushi-ken",
+              "toNodeId": "asakusa-culture-center",
+              "mode": "walk",
+              "straightLineKm": 0.5,
+              "practicalMinutes": {
+                "min": 8,
+                "max": 10
+              },
+              "color": "coral"
+            },
+            {
+              "id": "d1-s3",
+              "fromNodeId": "asakusa-culture-center",
+              "toNodeId": "sensoji",
+              "mode": "walk",
+              "straightLineKm": 0.5,
+              "practicalMinutes": {
+                "min": 20,
+                "max": 25
+              },
+              "color": "coral"
+            },
+            {
+              "id": "d1-s4",
+              "fromNodeId": "sensoji",
+              "toNodeId": "tokyo-cruise-asakusa-odaiba",
+              "mode": "walk",
+              "straightLineKm": 0.4,
+              "practicalMinutes": {
+                "min": 15,
+                "max": 20
+              },
+              "color": "coral"
+            },
+            {
+              "id": "d1-s5",
+              "fromNodeId": "tokyo-cruise-asakusa-odaiba",
+              "toNodeId": "odaiba-seaside-park",
+              "mode": "boat",
+              "straightLineKm": 9.3,
+              "practicalMinutes": {
+                "min": 50,
+                "max": 55
+              },
+              "color": "teal"
+            },
+            {
+              "id": "d1-s6",
+              "fromNodeId": "odaiba-seaside-park",
+              "toNodeId": "beside-seaside",
+              "mode": "train",
+              "straightLineKm": 3.1,
+              "practicalMinutes": {
+                "min": 25,
+                "max": 30
+              },
+              "color": "teal"
+            },
+            {
+              "id": "d1-s7",
+              "fromNodeId": "beside-seaside",
+              "toNodeId": "grand-hyatt-tokyo",
+              "mode": "metro",
+              "straightLineKm": 2.6,
+              "practicalMinutes": {
+                "min": 20,
+                "max": 25
+              },
+              "color": "teal"
+            }
+          ]
+        }
+      },
+      "heat": {
+        "id": "heat",
+        "extends": "main",
+        "timeline": [],
+        "route": {
+          "stops": [],
+          "segments": []
+        },
+        "replacedEntryIds": []
+      },
+      "rain": {
+        "id": "rain",
+        "extends": "main",
+        "timeline": [],
+        "route": {
+          "stops": [],
+          "segments": []
+        },
+        "replacedEntryIds": []
+      }
+    }
+  },
+  {
+    "id": "d2",
+    "date": "2026-08-19",
+    "title": "从百年森林走进谷根千的夕阳",
+    "highlights": [
+      "明治神宫森林",
+      "夏诣风车",
+      "谷根千街巷",
+      "夕阳阶梯",
+      "老宅乌冬"
+    ],
+    "reminders": [
+      "用明治神宫的森林给峰会午后降温，再乘一条千代田线直达根津。后半段只在谷根千慢走：风车、町屋咖啡、夕阳阶梯和老宅乌冬，全程没有商场任务。",
+      "最热时段在树林和咖啡馆；谷中外部路线拆成两段，每段 20 分钟内。排队超过 15 分钟就换附近有空调座位的店。",
+      "明治神宫参道来回约 2 km；到本殿就折返，不把树林当徒步挑战。",
+      "根津神社 8 月唐门约 5:00–18:00，授与所通常 9:30–17:30；17:30 后纪念品不保证。",
+      "夕阳阶梯店铺多在 18:00 前后关；顺序是先逛、再守光、最后出租车去晚餐。",
+      "强降雨时保留明治神宫最短往返和根津釜竹；取消夕阳阶梯长时间守光，把谷中段改成町屋咖啡 + 短程出租车。"
+    ],
+    "walking": {
+      "distanceKm": 6.1,
+      "estimatedSteps": 8700,
+      "longestOutdoorSegmentMinutes": 25
+    },
+    "variants": {
+      "main": {
+        "id": "main",
+        "timeline": [
+          {
+            "id": "d2-t1",
+            "nodeId": "grand-hyatt-tokyo",
+            "startsAt": "12:30",
+            "note": "峰会结束 + 轻午餐。若峰会含午餐直接出发；不含则酒店周边简餐 30 分钟。"
+          },
+          {
+            "id": "d2-t2",
+            "nodeId": "d2-transport-1",
+            "startsAt": "13:05",
+            "note": "君悦 → 明治神宫。步行至乃木坂站，千代田线到明治神宫前；约 25–30 分。"
+          },
+          {
+            "id": "d2-t3",
+            "nodeId": "meiji-jingu",
+            "startsAt": "13:35",
+            "note": "明治神宫森林慢走。南参道—鸟居—本殿短往返；每 20–25 分钟在阴凉处停一次。"
+          },
+          {
+            "id": "d2-t4",
+            "nodeId": "meiji-jingu",
+            "startsAt": "14:40",
+            "note": "Forest Terrace｜休息。冷饮、补水、洗手间；不追加博物馆或御苑。"
+          },
+          {
+            "id": "d2-t5",
+            "nodeId": "d2-transport-2",
+            "startsAt": "15:15",
+            "note": "明治神宫前 → 根津。千代田线直达根津，无换乘，约 25–30 分。"
+          },
+          {
+            "id": "d2-t6",
+            "nodeId": "nezu-shrine",
+            "startsAt": "15:45",
+            "note": "根津神社｜夏诣风车。楼门、社殿、千本鸟居；风车活动为 7/1–8/31。"
+          },
+          {
+            "id": "d2-t7",
+            "nodeId": "hagi-cafe",
+            "startsAt": "16:20",
+            "note": "根津 → 谷中咖啡。沿住宅小路约 15–20 分；体感不适就短程出租车。"
+          },
+          {
+            "id": "d2-t8",
+            "nodeId": "hagi-cafe",
+            "startsAt": "16:40",
+            "note": "HAGI CAFE/邻近咖啡｜休息。周三 HAGI 17:00 关门，只停 20 分钟；到店已满就立刻换邻近有冷气座位的店。"
+          },
+          {
+            "id": "d2-t9",
+            "nodeId": "yuyake-dandan",
+            "startsAt": "17:30",
+            "note": "谷中银座 + 夕阳阶梯。先逛店，再在日落前一小时守台阶金光；不挡居民通行。"
+          },
+          {
+            "id": "d2-t10",
+            "nodeId": "d2-transport-3",
+            "startsAt": "18:35",
+            "note": "夕阳阶梯 → 根津釜竹。出租车 5–10 分，避免高温天走回头路。"
+          },
+          {
+            "id": "d2-t11",
+            "nodeId": "kamachiku-nezu",
+            "startsAt": "19:00",
+            "note": "根津釜竹｜晚餐。釜扬/冷乌冬 + 时令小菜；建筑和庭院也是体验。"
+          },
+          {
+            "id": "d2-t12",
+            "nodeId": "d2-transport-4",
+            "startsAt": "20:30",
+            "note": "根津 → 君悦。千代田线至乃木坂，再步行回酒店；约 30–35 分。"
+          }
+        ],
+        "route": {
+          "stops": [
+            "grand-hyatt-tokyo",
+            "meiji-jingu",
+            "nezu-shrine",
+            "hagi-cafe",
+            "yuyake-dandan",
+            "kamachiku-nezu"
+          ],
+          "segments": [
+            {
+              "id": "d2-s1",
+              "fromNodeId": "grand-hyatt-tokyo",
+              "toNodeId": "meiji-jingu",
+              "mode": "metro",
+              "straightLineKm": 3.2,
+              "practicalMinutes": {
+                "min": 25,
+                "max": 30
+              },
+              "color": "teal"
+            },
+            {
+              "id": "d2-s2",
+              "fromNodeId": "meiji-jingu",
+              "toNodeId": "nezu-shrine",
+              "mode": "metro",
+              "straightLineKm": 7.4,
+              "practicalMinutes": {
+                "min": 25,
+                "max": 30
+              },
+              "color": "teal"
+            },
+            {
+              "id": "d2-s3",
+              "fromNodeId": "nezu-shrine",
+              "toNodeId": "hagi-cafe",
+              "mode": "walk",
+              "straightLineKm": 1.0,
+              "practicalMinutes": {
+                "min": 15,
+                "max": 20
+              },
+              "color": "coral"
+            },
+            {
+              "id": "d2-s4",
+              "fromNodeId": "hagi-cafe",
+              "toNodeId": "yuyake-dandan",
+              "mode": "walk",
+              "straightLineKm": 0.3,
+              "practicalMinutes": {
+                "min": 15,
+                "max": 20
+              },
+              "color": "coral"
+            },
+            {
+              "id": "d2-s5",
+              "fromNodeId": "yuyake-dandan",
+              "toNodeId": "kamachiku-nezu",
+              "mode": "taxi",
+              "straightLineKm": 1.1,
+              "practicalMinutes": {
+                "min": 5,
+                "max": 10
+              },
+              "color": "coral"
+            },
+            {
+              "id": "d2-s6",
+              "fromNodeId": "kamachiku-nezu",
+              "toNodeId": "grand-hyatt-tokyo",
+              "mode": "metro",
+              "straightLineKm": 7.2,
+              "practicalMinutes": {
+                "min": 30,
+                "max": 35
+              },
+              "color": "teal"
+            }
+          ]
+        }
+      },
+      "heat": {
+        "id": "heat",
+        "extends": "main",
+        "timeline": [],
+        "route": {
+          "stops": [],
+          "segments": []
+        },
+        "replacedEntryIds": []
+      },
+      "rain": {
+        "id": "rain",
+        "extends": "main",
+        "timeline": [],
+        "route": {
+          "stops": [],
+          "segments": []
+        },
+        "replacedEntryIds": []
+      }
+    }
+  },
+  {
+    "id": "d3",
+    "date": "2026-08-20",
+    "title": "镰仓经典，不把海岸玩成体力考试",
+    "highlights": [
+      "国宝大佛",
+      "长谷寺海景",
+      "老宅荞麦",
+      "bills 下午茶",
+      "海上富士山概率机位",
+      "18:25 日落"
+    ],
+    "reminders": [
+      "不追日出，也不登江之岛。上午完成大佛与长谷寺，午后从老宅荞麦面一路向湘南海岸推进。15:00 以后围绕七里滨和稻村崎做一件事：等光、看海、舒服吃饭。",
+      "富士山看的是能见度，不只是晴雨。15:00 在七里滨判断西侧天空；灰白就把目标切换为海面余晖和人物剪影。雷暴/强风时取消海岸守候。",
+      "8/20 日落约 18:25。日落后 10–15 分钟通常还有更柔和的粉蓝余晖，不要太阳一落就走。",
+      "富士山不承诺出现；西侧灰白时立即改拍海面、江之岛和人物剪影。",
+      "高德院炎热警戒日可能暂停胎内参观；密封水可带，其他饮食勿带入。",
+      "19:10 是返程底线；不在小町通追加购物，不把最后一天拖成早出晚归。",
+      "雷暴、强风或持续大雨：寺院只走核心区；取消海岸守日落，bills 室内休息后提早回东京。Windera 只有交通和临海安全时才保留。"
+    ],
+    "walking": {
+      "distanceKm": 6.7,
+      "estimatedSteps": 9500,
+      "longestOutdoorSegmentMinutes": 20
+    },
+    "variants": {
+      "main": {
+        "id": "main",
+        "timeline": [
+          {
+            "id": "d3-t1",
+            "nodeId": "d3-transport-1",
+            "startsAt": "08:45",
+            "note": "君悦 → 镰仓。出租车到品川约 20–30 分，JR 横须贺线直达镰仓约 50–55 分。"
+          },
+          {
+            "id": "d3-t2",
+            "nodeId": "d3-transport-2",
+            "startsAt": "10:15",
+            "note": "镰仓 → 长谷。江之电约 5 分；含候车和步行约 15–20 分。"
+          },
+          {
+            "id": "d3-t3",
+            "nodeId": "kotokuin-great-buddha",
+            "startsAt": "10:35",
+            "note": "高德院镰仓大佛。正面和右侧松枝机位；炎热警戒日胎内参观可能下午暂停。"
+          },
+          {
+            "id": "d3-t4",
+            "nodeId": "hasedera-kamakura",
+            "startsAt": "11:25",
+            "note": "步行 → 长谷寺。约 7–10 分；便利店补水，不连续走超过 15 分钟。"
+          },
+          {
+            "id": "d3-t5",
+            "nodeId": "hasedera-kamakura",
+            "startsAt": "11:35",
+            "note": "长谷寺。主殿、观景台和庭园为主；洞窟/高处散步道按体力追加。"
+          },
+          {
+            "id": "d3-t6",
+            "nodeId": "kamakura-matsubaraan",
+            "startsAt": "12:50",
+            "note": "长谷 → 由比滨。江之电 1 站；高温不硬走。"
+          },
+          {
+            "id": "d3-t7",
+            "nodeId": "kamakura-matsubaraan",
+            "startsAt": "13:10",
+            "note": "镰仓松原庵｜午餐。老宅荞麦面 + 时令小菜；提前订，吃七分饱。"
+          },
+          {
+            "id": "d3-t8",
+            "nodeId": "d3-transport-3",
+            "startsAt": "14:30",
+            "note": "由比滨 → 七里滨。江之电约 8 分，含候车和步行约 20 分。"
+          },
+          {
+            "id": "d3-t9",
+            "nodeId": "bills-shichirigahama",
+            "startsAt": "15:00",
+            "note": "bills 七里ヶ浜｜下午茶。ricotta hotcakes + 咖啡；若晚餐 Windera，只共享一份甜品。"
+          },
+          {
+            "id": "d3-t10",
+            "nodeId": "inamuragasaki-park",
+            "startsAt": "16:10",
+            "note": "七里滨轻拍 + 空调休息。每次户外 15–20 分钟；先判断富士山能见度。"
+          },
+          {
+            "id": "d3-t11",
+            "nodeId": "d3-transport-4",
+            "startsAt": "19:10",
+            "note": "最晚离开海岸 → 东京。江之电至镰仓，JR 至品川，再出租车回君悦；约 21:10–21:30 到达。"
+          }
+        ],
+        "route": {
+          "stops": [
+            "grand-hyatt-tokyo",
+            "kamakura-station",
+            "kotokuin-great-buddha",
+            "hasedera-kamakura",
+            "kamakura-matsubaraan",
+            "bills-shichirigahama",
+            "inamuragasaki-park"
+          ],
+          "segments": [
+            {
+              "id": "d3-s1",
+              "fromNodeId": "grand-hyatt-tokyo",
+              "toNodeId": "kamakura-station",
+              "mode": "train",
+              "straightLineKm": 41.3,
+              "practicalMinutes": {
+                "min": 80,
+                "max": 90
+              },
+              "color": "teal"
+            },
+            {
+              "id": "d3-s2",
+              "fromNodeId": "kamakura-station",
+              "toNodeId": "kotokuin-great-buddha",
+              "mode": "train",
+              "straightLineKm": 1.4,
+              "practicalMinutes": {
+                "min": 15,
+                "max": 20
+              },
+              "color": "teal"
+            },
+            {
+              "id": "d3-s3",
+              "fromNodeId": "kotokuin-great-buddha",
+              "toNodeId": "hasedera-kamakura",
+              "mode": "walk",
+              "straightLineKm": 0.5,
+              "practicalMinutes": {
+                "min": 7,
+                "max": 10
+              },
+              "color": "coral"
+            },
+            {
+              "id": "d3-s4",
+              "fromNodeId": "hasedera-kamakura",
+              "toNodeId": "kamakura-matsubaraan",
+              "mode": "train",
+              "straightLineKm": 0.6,
+              "practicalMinutes": {
+                "min": 15,
+                "max": 20
+              },
+              "color": "teal"
+            },
+            {
+              "id": "d3-s5",
+              "fromNodeId": "kamakura-matsubaraan",
+              "toNodeId": "bills-shichirigahama",
+              "mode": "train",
+              "straightLineKm": 2.7,
+              "practicalMinutes": {
+                "min": 18,
+                "max": 22
+              },
+              "color": "teal"
+            },
+            {
+              "id": "d3-s6",
+              "fromNodeId": "bills-shichirigahama",
+              "toNodeId": "inamuragasaki-park",
+              "mode": "train",
+              "straightLineKm": 1.1,
+              "practicalMinutes": {
+                "min": 10,
+                "max": 15
+              },
+              "color": "teal"
+            },
+            {
+              "id": "d3-s7",
+              "fromNodeId": "inamuragasaki-park",
+              "toNodeId": "grand-hyatt-tokyo",
+              "mode": "train",
+              "straightLineKm": 43.7,
+              "practicalMinutes": {
+                "min": 110,
+                "max": 130
+              },
+              "color": "teal"
+            }
+          ]
+        }
+      },
+      "heat": {
+        "id": "heat",
+        "extends": "main",
+        "timeline": [],
+        "route": {
+          "stops": [],
+          "segments": []
+        },
+        "replacedEntryIds": []
+      },
+      "rain": {
+        "id": "rain",
+        "extends": "main",
+        "timeline": [],
+        "route": {
+          "stops": [],
+          "segments": []
+        },
+        "replacedEntryIds": []
+      }
+    }
+  }
+]

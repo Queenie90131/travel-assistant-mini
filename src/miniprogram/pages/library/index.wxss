@@ -1,0 +1,13 @@
+.library-page { min-height: 100vh; padding: 42rpx 30rpx 90rpx; box-sizing: border-box; background: var(--color-paper); }
+.library-title { display: block; color: var(--color-ink); font-size: 46rpx; font-weight: 800; }
+.pdf-sheet { display: flex; justify-content: space-between; align-items: center; margin-top: 30rpx; padding: 30rpx; border-radius: 24rpx; background: var(--color-ink); color: var(--color-inverse); box-shadow: 0 18rpx 46rpx var(--color-shadow-medium); }
+.sheet-title, .sheet-meta { display: block; }
+.sheet-title { font-size: 29rpx; font-weight: 800; }
+.sheet-meta { margin-top: 8rpx; color: var(--color-border-strong); font-size: 21rpx; }
+.pdf-sheet button { width: 116rpx; height: 66rpx; margin: 0; padding: 0; border-radius: 999rpx; background: var(--color-sun); color: var(--color-ink); font-size: 22rpx; font-weight: 800; line-height: 66rpx; }
+.notes-section { margin-top: 40rpx; }
+.section-title { color: var(--color-ink); font-size: 31rpx; font-weight: 800; }
+.empty-note, .note-row { display: block; margin-top: 18rpx; padding: 24rpx; border-radius: 18rpx; background: var(--color-surface); color: var(--color-muted); font-size: 24rpx; line-height: 1.55; }
+.note-row { background: var(--color-note); color: var(--color-ink); }
+.offline-note { display: flex; flex-direction: column; gap: 10rpx; margin-top: 34rpx; padding: 26rpx; border-radius: 20rpx; background: var(--color-warning); color: var(--color-text); font-size: 23rpx; line-height: 1.55; }
+.offline-note text:first-child { color: var(--color-warning-text); font-weight: 800; }

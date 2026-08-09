@@ -1,0 +1,18 @@
+.route-map { position: relative; height: 420rpx; overflow: hidden; border-radius: 28rpx; background: var(--color-map); }
+.map-water { position: absolute; right: -120rpx; bottom: -110rpx; width: 470rpx; height: 300rpx; border-radius: 50%; background: var(--color-water); transform: rotate(-12deg); }
+.map-road { position: absolute; height: 18rpx; border-radius: 999rpx; background: var(--color-glass); }
+.map-road--one { left: -40rpx; top: 145rpx; width: 760rpx; transform: rotate(14deg); }
+.map-road--two { left: 220rpx; top: 60rpx; width: 520rpx; transform: rotate(72deg); }
+.route-line { position: absolute; z-index: 2; height: 8rpx; border-radius: 999rpx; background: var(--color-route); transform-origin: 0 50%; }
+.segment-code { position: absolute; left: 46%; top: -22rpx; min-width: 44rpx; height: 44rpx; border-radius: 50%; background: var(--color-inverse); color: var(--color-route); font-size: 19rpx; font-weight: 800; line-height: 44rpx; text-align: center; }
+.place-pin { position: absolute; z-index: 3; display: flex; align-items: center; justify-content: center; width: 54rpx; height: 54rpx; margin: -27rpx 0 0 -27rpx; border: 6rpx solid var(--color-inverse); border-radius: 50%; box-sizing: border-box; background: var(--color-pin); color: var(--color-surface); font-size: 22rpx; font-weight: 800; box-shadow: 0 10rpx 22rpx var(--color-shadow-medium); }
+.route-key { display: grid; grid-template-columns: 1fr 1fr; gap: 10rpx 18rpx; margin-top: 20rpx; }
+.place-row { display: flex; align-items: center; min-width: 0; width: 100%; margin: 0; padding: 0; background: transparent; color: var(--color-text); font-size: 23rpx; line-height: 1.4; text-align: left; }
+.place-number { flex: 0 0 auto; width: 36rpx; height: 36rpx; margin-right: 10rpx; border-radius: 50%; background: var(--color-coral-soft); color: var(--color-coral-text); font-size: 19rpx; font-weight: 800; line-height: 36rpx; text-align: center; }
+.route-list { margin-top: 30rpx; padding-top: 26rpx; border-top: 1rpx solid var(--color-border-strong); }
+.route-list-title { color: var(--color-ink); font-size: 30rpx; font-weight: 800; }
+.route-row { display: flex; align-items: flex-start; padding: 22rpx 0; border-bottom: 1rpx solid var(--color-border); }
+.route-code { flex: 0 0 auto; width: 56rpx; height: 44rpx; margin-right: 18rpx; border-radius: 10rpx; background: var(--color-route); color: var(--color-surface); font-size: 20rpx; font-weight: 800; line-height: 44rpx; text-align: center; }
+.route-copy { display: flex; flex-direction: column; min-width: 0; }
+.route-names { color: var(--color-ink); font-size: 25rpx; font-weight: 700; }
+.route-meta { margin-top: 8rpx; color: var(--color-muted); font-size: 22rpx; line-height: 1.45; }

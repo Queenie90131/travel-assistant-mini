@@ -1,0 +1,19 @@
+<view class="route-map" aria-label="地点编号与路线方向示意图">
+  <view class="map-water"></view>
+  <view class="map-road map-road--one"></view>
+  <view class="map-road map-road--two"></view>
+  <view wx:for="{{segments}}" wx:key="code" class="route-line" style="left:{{item.x}}%;top:{{item.y}}%;width:{{item.length}}%;transform:rotate({{item.angle}}deg)"><text class="segment-code" style="transform:rotate({{item.counterAngle}}deg)">{{item.code}}</text></view>
+  <view wx:for="{{pins}}" wx:key="nodeId" class="place-pin" style="left:{{item.x}}%;top:{{item.y}}%">{{item.number}}</view>
+</view>
+
+<view class="route-key">
+  <button wx:for="{{places}}" wx:key="nodeId" class="place-row" data-node-id="{{item.nodeId}}" bindtap="openNode"><text class="place-number">{{item.number}}</text><text>{{item.title}}</text></button>
+</view>
+
+<view class="route-list">
+  <text class="route-list-title">路线分段</text>
+  <view wx:for="{{routeRows}}" wx:key="code" class="route-row">
+    <text class="route-code">{{item.code}}</text>
+    <view class="route-copy"><text class="route-names">{{item.from}} → {{item.to}}</text><text class="route-meta">{{item.mode}} · 直线 {{item.distance}} km · {{item.duration}} 分</text></view>
+  </view>
+</view>

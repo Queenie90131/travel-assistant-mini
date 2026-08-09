@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src/miniprogram",
+    "outDir": "dist/miniprogram",
+    "types": ["miniprogram-api-typings"],
+    "sourceMap": false,
+    "declaration": false
+  },
+  "include": ["src/miniprogram/**/*.ts"],
+  "exclude": ["tests", "dist", "node_modules"]
+}

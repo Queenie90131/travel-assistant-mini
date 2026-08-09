@@ -1,0 +1,3 @@
+.hero-swiper { height: 510rpx; overflow: hidden; border-radius: 0 0 34rpx 34rpx; background: var(--color-chip); }
+.hero-image { width: 100%; height: 100%; }
+.hero-caption { position: absolute; left: 22rpx; right: 22rpx; bottom: 22rpx; display: flex; justify-content: space-between; padding: 12rpx 18rpx; border-radius: 999rpx; background: var(--color-overlay); color: var(--color-surface); font-size: 20rpx; -webkit-backdrop-filter: blur(14rpx); backdrop-filter: blur(14rpx); }

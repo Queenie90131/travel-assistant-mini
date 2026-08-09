@@ -1,0 +1,21 @@
+{
+  "pages": [
+    "pages/onboarding/index",
+    "pages/welcome/index",
+    "pages/home/index",
+    "pages/trip/index",
+    "pages/map/index",
+    "pages/detail/index",
+    "pages/search/index",
+    "pages/library/index"
+  ],
+  "window": {
+    "backgroundColor": "#f4f6f3",
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#f4f6f3",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "旅行助手"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

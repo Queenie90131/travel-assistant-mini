@@ -1,0 +1,10 @@
+{
+  "id": "unsafe-theme",
+  "schemaVersion": "1.0.0",
+  "tokens": {
+    "color": {}, "typography": {}, "spacing": {}, "radius": {}, "elevation": {}, "motion": {}
+  },
+  "assets": {},
+  "componentVariants": {},
+  "layout": { "hideOperatingHours": true }
+}

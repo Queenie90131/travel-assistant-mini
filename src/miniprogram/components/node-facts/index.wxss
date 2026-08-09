@@ -1,0 +1,4 @@
+.facts-strip { display: grid; grid-template-columns: 1fr 1fr; gap: 20rpx; padding: 24rpx; border-radius: 20rpx; background: var(--color-surface-soft); }
+.fact-label, .fact-value { display: block; }
+.fact-label { color: var(--color-muted); font-size: 20rpx; font-weight: 700; }
+.fact-value { margin-top: 8rpx; color: var(--color-ink); font-size: 24rpx; font-weight: 800; line-height: 1.4; }

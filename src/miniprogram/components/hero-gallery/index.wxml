@@ -1,0 +1,6 @@
+<swiper class="hero-swiper" indicator-dots="{{heroes.length > 1}}" circular="{{heroes.length > 1}}">
+  <swiper-item wx:for="{{heroes}}" wx:key="id">
+    <image class="hero-image" src="{{item.localPath || item.remoteUrl}}" mode="aspectFill" alt="{{item.alt}}"></image>
+    <view class="hero-caption"><text>真实地点图片</text><text>{{index + 1}} / {{heroes.length}}</text></view>
+  </swiper-item>
+</swiper>

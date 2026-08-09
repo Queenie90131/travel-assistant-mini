@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "tripId": "tokyo-kamakura-2026",
+  "revision": 1,
+  "title": "东京与镰仓 · 三日松弛旅行手账",
+  "timezone": "Asia/Tokyo",
+  "startDate": "2026-08-18",
+  "endDate": "2026-08-20",
+  "defaultCity": {
+    "id": "tokyo-location",
+    "name": "Tokyo",
+    "city": "Tokyo",
+    "address": "Tokyo, Japan",
+    "latitude": 35.6762,
+    "longitude": 139.6503,
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tokyo"
+  },
+  "welcomeCopy": "恭喜，你的神仙级朋友已经把热天少走冤枉路、好吃不踩雷和日落机位一起打包好了。",
+  "weatherPolicy": {
+    "heatThresholdC": 33,
+    "rainConditions": [
+      "rain",
+      "heavy-rain",
+      "thunderstorm"
+    ]
+  },
+  "dayIds": [
+    "d1",
+    "d2",
+    "d3"
+  ],
+  "nodeIds": [
+    "grand-hyatt-tokyo",
+    "asakusa-sushi-ken",
+    "asakusa-culture-center",
+    "sensoji",
+    "tokyo-cruise-asakusa-odaiba",
+    "odaiba-seaside-park",
+    "beside-seaside",
+    "terrace-dining-tango",
+    "meiji-jingu",
+    "nezu-shrine",
+    "hagi-cafe",
+    "yuyake-dandan",
+    "kamachiku-nezu",
+    "kotokuin-great-buddha",
+    "hasedera-kamakura",
+    "kamakura-matsubaraan",
+    "bills-shichirigahama",
+    "inamuragasaki-park",
+    "inamuragasaki-light-meal",
+    "windera-cafe-shichirigahama",
+    "loncafe-enoshima",
+    "sangosho-honten",
+    "kamakura-station",
+    "d1-transport-1",
+    "d1-transport-2",
+    "d1-transport-3",
+    "d1-transport-4",
+    "d2-transport-1",
+    "d2-transport-2",
+    "d2-transport-3",
+    "d2-transport-4",
+    "d3-transport-1",
+    "d3-transport-2",
+    "d3-transport-3",
+    "d3-transport-4"
+  ],
+  "themeId": "shin-edo-c1",
+  "contentVerifiedAt": "2026-08-06"
+}

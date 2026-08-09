@@ -1,0 +1,5 @@
+<view class="audio-bar">
+  <view><text class="audio-title">听讲解</text><text class="audio-subtitle">年轻版地点故事 · 约 60 秒</text></view>
+  <button wx:if="{{status === 'closed'}}" bindtap="play">{{available ? '播放' : '试听入口'}}</button>
+  <button wx:else bindtap="close">关闭</button>
+</view>

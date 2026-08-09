@@ -1,0 +1,13 @@
+.timeline-entry { position: relative; display: grid; grid-template-columns: 138rpx 1fr; gap: 22rpx; padding: 26rpx 0; border-bottom: 1rpx solid var(--color-border); }
+.timeline-entry::before { content: ""; position: absolute; left: 122rpx; top: 0; bottom: 0; width: 2rpx; background: var(--color-border-strong); }
+.time-column { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; }
+.time { color: var(--color-ink); font-size: 27rpx; font-weight: 800; }
+.category { margin-top: 8rpx; padding: 5rpx 11rpx; border-radius: 8rpx; background: var(--color-chip); color: var(--color-text); font-size: 19rpx; font-weight: 700; }
+.entry-body { padding-left: 12rpx; }
+.entry-title { display: block; color: var(--color-ink); font-size: 29rpx; font-weight: 800; }
+.entry-note { display: block; margin-top: 10rpx; color: var(--color-muted); font-size: 23rpx; line-height: 1.5; }
+.timeline-entry--accommodation .category { background: var(--color-hotel); color: var(--color-hotel-text); }
+.timeline-entry--food .category { background: var(--color-food); color: var(--color-food-text); }
+.timeline-entry--transport .category { background: var(--color-transport); color: var(--color-accent-dark); }
+.timeline-entry--attraction .category { background: var(--color-attraction); color: var(--color-attraction-text); }
+.timeline-entry--activity .category { background: var(--color-activity); color: var(--color-activity-text); }

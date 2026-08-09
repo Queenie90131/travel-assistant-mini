@@ -1,0 +1,30 @@
+{
+  "manifest": {
+    "schemaVersion": "1.0.0",
+    "tripId": "invalid-hours",
+    "dayIds": ["d1"],
+    "nodeIds": ["attraction-1"]
+  },
+  "days": [
+    {
+      "id": "d1",
+      "walking": { "distanceKm": 2, "estimatedSteps": 3000, "longestOutdoorSegmentMinutes": 20 },
+      "variants": {
+        "main": {
+          "id": "main",
+          "timeline": [{ "id": "entry-1", "nodeId": "attraction-1", "startsAt": "10:00" }],
+          "route": { "stops": ["attraction-1"], "segments": [] }
+        }
+      }
+    }
+  ],
+  "nodes": {
+    "attraction-1": {
+      "id": "attraction-1",
+      "kind": "attraction",
+      "heroMedia": [{ "id": "hero", "role": "hero", "aiGenerated": false, "hasWatermark": false, "sourceUrl": "https://example.com/photo", "alt": "景点照片" }],
+      "sourceRefs": [{ "id": "official", "url": "https://example.com", "checkedAt": "2026-08-06" }],
+      "verifiedAt": "2026-08-06"
+    }
+  }
+}
