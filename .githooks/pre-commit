@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+
+repo_root=$(git rev-parse --show-toplevel)
+exec node "$repo_root/tools/governance/check-governance.mjs" --root "$repo_root" --staged
