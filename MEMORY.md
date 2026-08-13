@@ -33,8 +33,8 @@
 | Node 24.x 开发环境 | `Static verified` | Homebrew `node@24` 24.19.0 已安装；以该版本运行治理检查、114 项测试、类型检查和构建通过 |
 | 微信开发者工具可启动 | `Runtime verified` | Stable v2.01.2510290、bundle `com.tencent.webplusdevtools`；项目根目录已导入并启动 iPhone 15 Pro Max（iOS 16）模拟器 |
 | 微信平台预检 | `Runtime verified` | `docs/governance/evidence/2026-08-13-wechat-runtime-home-observation.md`；开发者工具已加载项目，调试 AppID 为本机调试分配值，真机/预览资格仍未知 |
-| 微信真实运行时 | `Runtime verified` | 引导页与 `pages/home/index` 的 D1 地图默认视图已经在模拟器渲染；控制台 `Errors: 0`；项目 WXSS 警告待修复 |
-| P0 纵向切片 | `unknown` | 需要记录目标容器、操作路径和截图/日志 |
+| 微信真实运行时 | `Runtime verified` | 引导页、D1 地图默认视图及地图→时间轴切换已经在模拟器渲染；控制台未见 JavaScript Error；项目 WXSS 警告待修复 |
+| P0 纵向切片 | `unknown` | 前半段入口→D1 首页→地图/时间轴已验证；仍需验证一个详情及返回恢复 |
 | 用户验收 | `unknown` | 尚未由用户在指定设备和流程中确认 |
 
 ## 未知与阻塞
@@ -72,6 +72,12 @@
 - 本机调试使用开发者工具分配的 `wx1cc707441038963a`；这不等于真机预览、发布或正式 AppID 资格已通过。
 - 运行时发现 `src/miniprogram/components/reminder-panel/index.wxss:8` 的标签选择器警告；在得到评审结论前不得把修复混入新增功能。`WAWorker.js` 的 `reportRealtimeAction` 警告尚未定位到项目源码，暂不归因。
 - 自动化控制无法稳定命中前景模拟器，时间轴→详情→返回恢复仍是 `unknown`；不得把首页渲染升级成完整 P0 通过。
+
+### 2026-08-13：修复并验证地图到时间轴切换
+
+- 用户报告“时间轴”点击无响应；临时诊断确认子组件收到点击并发出 `select-view`，但首页没有收到事件。
+- 根因是带连字符自定义事件使用 `bindselect-view` 监听。改为显式 `bind:select-view` 后，真实模拟器显示时间轴激活、“今天怎么走”及 5 条行程条目，地图→时间轴切换为 `Runtime verified`。
+- 修复增加静态回归测试，且临时诊断日志已删除。完整 P0 仍需详情打开与返回恢复的真实运行时证据。
 
 ## 记忆更新协议
 
