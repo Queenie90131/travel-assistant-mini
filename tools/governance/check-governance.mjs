@@ -75,7 +75,11 @@ if (stagedMode && agents && memory) {
   let stagedDiff = '';
   try {
     stagedNames = execFileSync('git', ['-C', root, 'diff', '--cached', '--name-only'], { encoding: 'utf8' });
-    stagedDiff = execFileSync('git', ['-C', root, 'diff', '--cached', '--unified=0'], { encoding: 'utf8' });
+    stagedDiff = execFileSync(
+      'git',
+      ['-C', root, 'diff', '--cached', '--unified=0', '--', 'records', 'docs/governance/evidence'],
+      { encoding: 'utf8' },
+    );
   } catch (error) {
     errors.push(`无法读取 staged Git 状态：${error.message}`);
   }
