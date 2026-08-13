@@ -37,7 +37,7 @@
 | 提醒卡片 WXSS 兼容性 | `Runtime verified` | `docs/governance/evidence/2026-08-13-reminder-panel-wxss-runtime-repair.md`；禁止的组件标签选择器已改为类选择器，重新编译后未再出现该项目警告 |
 | 连字符自定义事件监听 | `Runtime verified` | `docs/governance/evidence/2026-08-13-hyphenated-event-binding-repair.md`、`docs/governance/evidence/2026-08-13-p0-vertical-slice-runtime.md`；详情链路已在模拟器复测，其他同类入口仍需分别验证 |
 | P0 纵向切片 | `Runtime verified` | `docs/governance/evidence/2026-08-13-p0-vertical-slice-runtime.md`；用户在模拟器完成入口→时间轴→详情→原生返回，时间轴状态保留 |
-| 自定义导航安全区 | `Static verified` | `docs/governance/evidence/2026-08-13-custom-navigation-safe-area-static.md`；已按真实胶囊边界预留首页右侧，并补齐三页上下安全区；待灵动岛和 320px 复测 |
+| 自定义导航安全区 | `unknown` | 静态证据见 `docs/governance/evidence/2026-08-13-custom-navigation-safe-area-static.md`；灵动岛与 320px 复测失败见 `docs/governance/evidence/2026-08-13-custom-navigation-safe-area-runtime-failure.md`，待顶部边界与窄屏布局修复 |
 | 用户验收 | `unknown` | 尚未由用户在指定设备和流程中确认 |
 
 ## 未知与阻塞
@@ -104,6 +104,12 @@
 - 首页使用 `wx.getMenuButtonBoundingClientRect()` 计算胶囊左侧可用宽度，并以动态右内边距让顶部内容避开胶囊；首页、引导页和欢迎页补齐顶部/底部安全区。
 - 方案保留现有自定义导航和搜索入口，不把 tabBar、线框/PDF 内容或提醒结构重构混入安全区修复。
 - 单元测试、首页静态合同、类型检查和构建通过；灵动岛机型与 320px 宽度截图未取得，因此状态保持 `Static verified`。
+
+### 2026-08-13：自定义导航安全区运行时复测失败
+
+- 用户截图确认 iPhone 灵动岛机型的搜索仍与灵动岛纵向重叠；iPhone 5（320px）的位置/天气栏被双列网格压缩为不可读形态。底部未观察到 Home 指示条遮挡。
+- 根因是当前计算只预留胶囊右侧，未以胶囊底边作为顶部起点；窄屏仍强制双列顶部布局。
+- 安全区状态降为 `unknown`。待用户确认后，实施“顶部/右侧双向胶囊边界 + 320px 单列顶部栏”的最小修复，不能把静态通过包装成运行时通过。
 
 ## 记忆更新协议
 
