@@ -31,13 +31,14 @@
 | 显式治理命令 | `Implemented` | `governance:start`、`governance:preflight`、`governance:record` 已加入 `package.json` 和研发合同 |
 | 治理命令静态验证 | `Static verified` | `docs/governance/evidence/2026-08-13-governance-workflow-verification.md`；证据记录 `27077b8e-c564-4be0-bb3a-a4c8e3cbd93f`；当前 Node 22.23.0 不符合项目声明 |
 | Node 24.x 开发环境 | `unknown` | 默认 Node 22.23.0、Homebrew Node 26.6.0；常见 Node 24 路径未发现，需用户提供或安装后复验 |
+| 微信平台预检 | `unknown` | `docs/governance/evidence/2026-08-13-wechat-platform-preflight.md`；证据记录 `032a34e8-fe7a-40a3-96c4-bc7c2a08a701`；未发现微信开发者工具，`touristappid` 的运行条件未知 |
 | 微信真实运行时 | `unknown` | 尚需开发者工具/模拟器/真机实测 |
 | P0 纵向切片 | `unknown` | 需要记录目标容器、操作路径和截图/日志 |
 | 用户验收 | `unknown` | 尚未由用户在指定设备和流程中确认 |
 
 ## 未知与阻塞
 
-- 是否已安装并可启动微信开发者工具：`unknown`。
+- 是否已安装并可启动微信开发者工具：`unknown`；标准安装路径与 Spotlight bundle 查询未发现，仍不排除自定义路径。
 - 是否存在可用于本项目的 Node 24.x：`unknown`；当前默认 Node 22.23.0 和 Homebrew Node 26.6.0 均不符合 `>=24 <25`。
 - 是否具备可用的 AppID、账号和预览条件：`unknown`。
 - 安全区、胶囊、原生控件、页面栈、地图、音频、剪贴板和离线行为：必须通过最小实验确认。
@@ -57,6 +58,7 @@
 - 新增 `governance:start`（任务开场）、`governance:preflight`（阶段预检）和 `governance:record`（追加 JSONL 证据）。它们是项目脚本，不冒充 Codex 原生 Hook。
 - `Runtime verified` 必须附目标容器和操作路径；`User accepted` 必须附验收人、设备和结论。记录脚本只追加证据，长期记忆由 Codex 显式同步。
 - 静态验证在 Node 22.23.0 下通过，但预检发现它不符合项目声明 `>=24 <25`；未解决前不得进入微信运行时或 P0 纵向切片。
+- 微信平台预检已确认构建入口和 8 个页面清单存在，但未发现微信开发者工具，且 `touristappid` 不足以证明开发者登录、预览或真机调试条件；P0 真实纵向切片保持 `unknown`。
 
 ## 记忆更新协议
 
