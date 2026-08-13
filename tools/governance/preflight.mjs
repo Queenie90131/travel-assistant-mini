@@ -21,6 +21,7 @@ function inspect(root, stage, options) {
   const projectConfig = inspectProjectConfiguration(root);
   const developerTools = getWeChatDeveloperTools({
     candidatePaths: typeof options['developer-tools-path'] === 'string' ? [options['developer-tools-path']] : undefined,
+    observedBundleId: typeof options['developer-tools-bundle-id'] === 'string' ? options['developer-tools-bundle-id'] : undefined,
   });
   const records = readEvidenceRecords(root);
   const commonChecks = {
@@ -47,8 +48,13 @@ function inspect(root, stage, options) {
       if (projectConfig.pages.length === 0) blockers.push('构建后 app.json 没有可导入的小程序页面。');
       if (projectConfig.appidType === 'touristappid') unknowns.push('当前 AppID 为 touristappid；开发者身份、预览和真机条件尚未确认。');
     }
-    if (developerTools.found.length === 0) blockers.push('未发现微信开发者工具；无法建立真实小程序运行时。');
-    else unknowns.push('已发现开发者工具，但尚未确认可启动、版本、登录身份、导入和模拟器首屏结果。');
+    if (developerTools.found.length === 0 && !developerTools.observedBundleId) {
+      blockers.push('未发现微信开发者工具；无法建立真实小程序运行时。');
+    } else if (developerTools.observedBundleId) {
+      unknowns.push(`已观察到开发者工具 bundle ${developerTools.observedBundleId} 正在运行；安装路径未被自动索引，仍需确认项目导入和模拟器首屏结果。`);
+    } else {
+      unknowns.push('已发现开发者工具，但尚未确认可启动、版本、登录身份、导入和模拟器首屏结果。');
+    }
   }
 
   if (stage === 'vertical-slice') {

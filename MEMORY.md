@@ -6,10 +6,10 @@
 
 ## 当前阶段
 
-- 阶段结果：先解除 Node 24.x 开发环境阻塞，再建立微信小程序真实运行时 P0 纵向切片。
+- 阶段结果：在微信开发者工具导入项目根目录，建立真实运行时 P0 纵向切片。
 - 当前主交付：入口 → D1 首页 → 地图/时间轴 → 一个详情 → 返回/恢复。
 - 当前总体状态：`unknown`。
-- 当前运行时：默认 Node 为 22.23.0，和项目声明 `>=24 <25` 不兼容；微信开发者工具、模拟器、真机和正式 AppID 条件仍需确认。
+- 当前运行时：Node 24.19.0 已可用且符合 `>=24 <25`；微信开发者工具已实际启动，但项目导入、模拟器、真机和正式 AppID 条件仍需确认。
 - 当前范围纪律：真实纵向切片未通过前，冻结新增主题、内容治理、多包和发布能力。
 
 ## 长期研发规则
@@ -30,16 +30,16 @@
 | 项目级 `MEMORY.md` | `Implemented` | 当前仓库文件 |
 | 显式治理命令 | `Implemented` | `governance:start`、`governance:preflight`、`governance:record` 已加入 `package.json` 和研发合同 |
 | 治理命令静态验证 | `Static verified` | `docs/governance/evidence/2026-08-13-governance-workflow-verification.md`；证据记录 `27077b8e-c564-4be0-bb3a-a4c8e3cbd93f`；当前 Node 22.23.0 不符合项目声明 |
-| Node 24.x 开发环境 | `unknown` | 默认 Node 22.23.0、Homebrew Node 26.6.0；常见 Node 24 路径未发现，需用户提供或安装后复验 |
-| 微信平台预检 | `unknown` | `docs/governance/evidence/2026-08-13-wechat-platform-preflight.md`；证据记录 `032a34e8-fe7a-40a3-96c4-bc7c2a08a701`；未发现微信开发者工具，`touristappid` 的运行条件未知 |
+| Node 24.x 开发环境 | `Static verified` | Homebrew `node@24` 24.19.0 已安装；以该版本运行治理检查、114 项测试、类型检查和构建通过 |
+| 微信开发者工具可启动 | `unknown` | 本机 GUI 已观察到 Stable v2.01.2510290 正在运行，bundle `com.tencent.webplusdevtools`；项目尚未导入，不能推断小程序运行结果 |
+| 微信平台预检 | `unknown` | `docs/governance/evidence/2026-08-13-wechat-platform-preflight.md`、`2026-08-13-runtime-environment-recovery.md`；证据记录 `032a34e8-fe7a-40a3-96c4-bc7c2a08a701`、`37618657-cbbc-42d5-94ce-c6c0a9e1621e`；模拟器和 AppID 条件未知 |
 | 微信真实运行时 | `unknown` | 尚需开发者工具/模拟器/真机实测 |
 | P0 纵向切片 | `unknown` | 需要记录目标容器、操作路径和截图/日志 |
 | 用户验收 | `unknown` | 尚未由用户在指定设备和流程中确认 |
 
 ## 未知与阻塞
 
-- 是否已安装并可启动微信开发者工具：`unknown`；标准安装路径与 Spotlight bundle 查询未发现，仍不排除自定义路径。
-- 是否存在可用于本项目的 Node 24.x：`unknown`；当前默认 Node 22.23.0 和 Homebrew Node 26.6.0 均不符合 `>=24 <25`。
+- 微信开发者工具项目根目录是否可成功导入、模拟器是否可启动：`unknown`。
 - 是否具备可用的 AppID、账号和预览条件：`unknown`。
 - 安全区、胶囊、原生控件、页面栈、地图、音频、剪贴板和离线行为：必须通过最小实验确认。
 - 任何时间敏感的旅行内容、交通、天气、营业时间和预约信息：发布或预订前必须重新核验。
@@ -59,6 +59,12 @@
 - `Runtime verified` 必须附目标容器和操作路径；`User accepted` 必须附验收人、设备和结论。记录脚本只追加证据，长期记忆由 Codex 显式同步。
 - 静态验证在 Node 22.23.0 下通过，但预检发现它不符合项目声明 `>=24 <25`；未解决前不得进入微信运行时或 P0 纵向切片。
 - 微信平台预检已确认构建入口和 8 个页面清单存在，但未发现微信开发者工具，且 `touristappid` 不足以证明开发者登录、预览或真机调试条件；P0 真实纵向切片保持 `unknown`。
+
+### 2026-08-13：恢复合规 Node 环境并观察到新版开发者工具
+
+- 经用户授权安装 Homebrew `node@24` 24.19.0；以该版本运行治理检查、114 项测试、类型检查和构建均通过。
+- 微信开发者工具 Stable v2.01.2510290 已通过 GUI 实际启动，bundle 为 `com.tencent.webplusdevtools`。原预检遗漏该新版 bundle，已修复为同时识别新旧标识；系统索引没有返回安装路径时，显式 bundle 观察会被标为人工/GU I 观察，不能冒充自动发现。
+- 首次错误选择 `dist/miniprogram/` 后在创建项目前已取消；真实导入必须选择包含 `project.config.json` 的项目根目录 `/Users/queenie/Documents/旅行助手`。项目未导入前不产生 `Runtime verified` 结论。
 
 ## 记忆更新协议
 

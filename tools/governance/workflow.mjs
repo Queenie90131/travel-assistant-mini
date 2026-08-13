@@ -13,6 +13,11 @@ export const VALID_EVIDENCE_STATUSES = new Set([
 
 export const VALID_STAGES = new Set(['governance', 'wechat-runtime', 'vertical-slice']);
 
+const WECHAT_DEVELOPER_TOOL_BUNDLE_IDS = [
+  'com.tencent.wechatdevtools',
+  'com.tencent.webplusdevtools',
+];
+
 const REQUIRED_AGENTS_SECTIONS = [
   '# 项目研发宪法',
   'MEMORY.md',
@@ -176,24 +181,38 @@ export function getProjectMemory(root) {
   };
 }
 
-export function getWeChatDeveloperTools({ candidatePaths } = {}) {
+export function getWeChatDeveloperTools({ candidatePaths, observedBundleId } = {}) {
   const standardPaths = [
     '/Applications/wechatwebdevtools.app',
     '/Applications/微信开发者工具.app',
   ];
   const pathsToSearch = candidatePaths ?? standardPaths;
+  const observedSupportedBundleId = WECHAT_DEVELOPER_TOOL_BUNDLE_IDS.includes(observedBundleId) ? observedBundleId : null;
   if (candidatePaths) {
-    return { found: pathsToSearch.filter(existsSync), searchedPaths: pathsToSearch, spotlightAvailable: false };
+    return {
+      found: pathsToSearch.filter(existsSync),
+      searchedPaths: pathsToSearch,
+      searchedBundleIds: [],
+      spotlightAvailable: false,
+      observedBundleId: observedSupportedBundleId,
+      observationSource: observedSupportedBundleId ? 'explicit CLI observation' : null,
+    };
   }
-  const spotlight = spawnSync('mdfind', ['kMDItemCFBundleIdentifier == "com.tencent.wechatdevtools"'], {
-    encoding: 'utf8',
-    timeout: 3000,
-  });
-  const spotlightPaths = spotlight.status === 0
+  const spotlightResults = WECHAT_DEVELOPER_TOOL_BUNDLE_IDS.map((bundleId) => spawnSync('mdfind', [
+    `kMDItemCFBundleIdentifier == "${bundleId}"`,
+  ], { encoding: 'utf8', timeout: 3000 }));
+  const spotlightPaths = spotlightResults.flatMap((spotlight) => spotlight.status === 0
     ? spotlight.stdout.split(/\r?\n/).map((path) => path.trim()).filter(Boolean)
-    : [];
+    : []);
   const found = [...new Set([...pathsToSearch.filter(existsSync), ...spotlightPaths.filter(existsSync)])];
-  return { found, searchedPaths: standardPaths, spotlightAvailable: spotlight.status === 0 };
+  return {
+    found,
+    searchedPaths: standardPaths,
+    searchedBundleIds: WECHAT_DEVELOPER_TOOL_BUNDLE_IDS,
+    spotlightAvailable: spotlightResults.every((spotlight) => spotlight.status === 0),
+    observedBundleId: observedSupportedBundleId,
+    observationSource: observedSupportedBundleId ? 'explicit CLI observation' : null,
+  };
 }
 
 export function inspectNodeRequirement(root) {

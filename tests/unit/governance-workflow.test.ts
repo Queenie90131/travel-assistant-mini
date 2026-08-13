@@ -98,6 +98,26 @@ describe('governance workflow commands', () => {
     expect(report.checks.projectConfig).toBeDefined();
   });
 
+  it('accepts a supported, explicitly observed developer-tool bundle without pretending it was auto-discovered', () => {
+    const root = createGovernedProject();
+    const result = runCommand('preflight', root, [
+      '--stage', 'wechat-runtime',
+      '--developer-tools-bundle-id', 'com.tencent.webplusdevtools',
+      '--json',
+    ]);
+
+    expect(result.status).toBe(0);
+    const report = JSON.parse(result.stdout) as {
+      decision: string;
+      blockers: string[];
+      checks: { developerTools: { observedBundleId: string; observationSource: string } };
+    };
+    expect(report.decision).toBe('UNKNOWN');
+    expect(report.blockers).toEqual([]);
+    expect(report.checks.developerTools.observedBundleId).toBe('com.tencent.webplusdevtools');
+    expect(report.checks.developerTools.observationSource).toBe('explicit CLI observation');
+  });
+
   it('blocks a phase when the actual Node major version violates the project declaration', () => {
     const root = createGovernedProject('>=999 <1000');
     const result = runCommand('preflight', root, ['--stage', 'governance', '--json']);
