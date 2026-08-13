@@ -6,6 +6,8 @@
 
 每次研发任务开始时，必须先阅读本文件和项目级 `MEMORY.md`，再开始实现。任务开场必须输出：平台预检、真实运行容器、开发工具/模拟器/真机/AppID 条件、当前未知项、最小实验、允许范围、验证方式和停止条件。
 
+任务开场必须显式执行 `npm run governance:start`；每个阶段开始前必须执行 `npm run governance:preflight -- --stage <governance|wechat-runtime|vertical-slice>`；每个阶段结束后，必须先形成仓库内证据文件，再执行 `npm run governance:record -- ...` 追加证据账本，最后同步更新 `MEMORY.md`。三个命令是项目脚本，不是 Codex 原生生命周期 Hook；Git `pre-commit` 仍只在提交时自动运行。
+
 本项目的 `MEMORY.md` 是独立的项目长期记忆，不依赖全局记忆文件。它记录当前阶段、决策、证据、未知项和可复用经验；未经用户批准不得擅自把候选经验写入稳定规则。
 
 Git `pre-commit` Hook 只验证治理文件和证据状态，不代表 Codex 每一轮都自动执行 Hook。Hook 的安装、检查和限制见 `docs/GOVERNANCE.md`。
