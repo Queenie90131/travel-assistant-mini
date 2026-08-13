@@ -5,4 +5,4 @@
 .reminder--user-note .reminder-label { color: var(--color-accent-dark); }
 .reminder-copy { display: block; margin-top: 10rpx; color: var(--color-ink); font-size: 25rpx; line-height: 1.55; }
 .note-actions { display: flex; gap: 20rpx; margin-top: 14rpx; }
-.note-actions button { margin: 0; padding: 0; background: transparent; color: var(--color-accent-dark); font-size: 22rpx; font-weight: 700; line-height: 44rpx; }
+.note-action { margin: 0; padding: 0; background: transparent; color: var(--color-accent-dark); font-size: 22rpx; font-weight: 700; line-height: 44rpx; }

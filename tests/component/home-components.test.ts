@@ -39,4 +39,13 @@ describe('home interactions', () => {
     expect(wxml).toContain('行程提醒');
     expect(wxml).toContain('我的备注');
   });
+
+  it('uses a class selector for note actions so component WXSS is valid in WeChat', () => {
+    const wxml = readFileSync(resolve(import.meta.dirname, '../../src/miniprogram/components/reminder-panel/index.wxml'), 'utf8');
+    const wxss = readFileSync(resolve(import.meta.dirname, '../../src/miniprogram/components/reminder-panel/index.wxss'), 'utf8');
+
+    expect(wxml).toContain('class="note-action"');
+    expect(wxss).toContain('.note-action {');
+    expect(wxss).not.toContain('.note-actions button');
+  });
 });

@@ -33,7 +33,8 @@
 | Node 24.x 开发环境 | `Static verified` | Homebrew `node@24` 24.19.0 已安装；以该版本运行治理检查、114 项测试、类型检查和构建通过 |
 | 微信开发者工具可启动 | `Runtime verified` | Stable v2.01.2510290、bundle `com.tencent.webplusdevtools`；项目根目录已导入并启动 iPhone 15 Pro Max（iOS 16）模拟器 |
 | 微信平台预检 | `Runtime verified` | `docs/governance/evidence/2026-08-13-wechat-runtime-home-observation.md`；开发者工具已加载项目，调试 AppID 为本机调试分配值，真机/预览资格仍未知 |
-| 微信真实运行时 | `Runtime verified` | 引导页、D1 地图默认视图及地图→时间轴切换已经在模拟器渲染；控制台未见 JavaScript Error；项目 WXSS 警告待修复 |
+| 微信真实运行时 | `Runtime verified` | 引导页、D1 地图默认视图及地图→时间轴切换已经在模拟器渲染；Console 未见 JavaScript Error；已修复的组件 WXSS 警告见下一行，`WAWorker.js` 工具侧警告仍未归因 |
+| 提醒卡片 WXSS 兼容性 | `Runtime verified` | `docs/governance/evidence/2026-08-13-reminder-panel-wxss-runtime-repair.md`；禁止的组件标签选择器已改为类选择器，重新编译后未再出现该项目警告 |
 | P0 纵向切片 | `unknown` | 前半段入口→D1 首页→地图/时间轴已验证；仍需验证一个详情及返回恢复 |
 | 用户验收 | `unknown` | 尚未由用户在指定设备和流程中确认 |
 
@@ -78,6 +79,12 @@
 - 用户报告“时间轴”点击无响应；临时诊断确认子组件收到点击并发出 `select-view`，但首页没有收到事件。
 - 根因是带连字符自定义事件使用 `bindselect-view` 监听。改为显式 `bind:select-view` 后，真实模拟器显示时间轴激活、“今天怎么走”及 5 条行程条目，地图→时间轴切换为 `Runtime verified`。
 - 修复增加静态回归测试，且临时诊断日志已删除。完整 P0 仍需详情打开与返回恢复的真实运行时证据。
+
+### 2026-08-13：修复提醒卡片组件 WXSS 选择器警告
+
+- 根因是组件样式使用 `.note-actions button` 标签组合选择器；微信组件 WXSS 不允许标签选择器。
+- 改为显式 `.note-action` 类，并增加静态回归断言。类型检查、116 项测试、构建均通过；在 iPhone 15 Pro Max 模拟器重新编译后，Console 为 `Errors: 0` 且未复现该项目选择器警告。
+- 自动化控制在点击时间轴首项时失去窗口，详情与返回恢复仍是 `unknown`，不得据此将 P0 升级为通过。
 
 ## 记忆更新协议
 
