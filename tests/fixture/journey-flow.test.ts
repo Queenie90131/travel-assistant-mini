@@ -2,8 +2,8 @@ import { describe, expect, it } from 'vitest';
 
 import { launchFixtureApp } from '../helpers/fixture-app';
 
-describe('offline-capable journey', () => {
-  it('completes the agreed core journey without a backend', async () => {
+describe('offline-capable journey fixture', () => {
+  it('models the agreed core journey without a backend', async () => {
     const app = await launchFixtureApp();
     await app.onboarding.enterName('小鹿');
     await app.location.fail();

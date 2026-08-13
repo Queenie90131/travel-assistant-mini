@@ -1,1 +1,1 @@
-<view class="timeline-list"><timeline-entry wx:for="{{entries}}" wx:key="id" entry="{{item}}" bindopen-node="openNode"></timeline-entry></view>
+<view class="timeline-list"><timeline-entry wx:for="{{entries}}" wx:key="id" entry="{{item}}" bind:open-node="openNode"></timeline-entry></view>

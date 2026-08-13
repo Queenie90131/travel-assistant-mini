@@ -1,6 +1,6 @@
 <view class="home-page">
   <view class="topbar">
-    <location-weather-bar location="{{locationLabel}}" weather-label="{{weatherLabel}}" bindselect-location="selectLocation" bindretry-weather="retryWeather"></location-weather-bar>
+    <location-weather-bar location="{{locationLabel}}" weather-label="{{weatherLabel}}" bind:select-location="selectLocation" bind:retry-weather="retryWeather"></location-weather-bar>
     <button class="search-button" bindtap="openSearch" aria-label="搜索行程">搜索</button>
   </view>
 
@@ -22,7 +22,7 @@
 
   <view class="reminder-section">
     <view class="section-heading"><text>出发前扫一眼</text></view>
-    <reminder-panel reminders="{{reminders}}" bindedit-note="editNote" binddelete-note="deleteNote"></reminder-panel>
+    <reminder-panel reminders="{{reminders}}" bind:edit-note="editNote" bind:delete-note="deleteNote"></reminder-panel>
     <view wx:if="{{editingNoteId}}" class="note-editor">
       <textarea class="note-editor-input" value="{{editingNoteContent}}" maxlength="300" bindinput="editNoteInput"></textarea>
       <view class="note-editor-actions">
@@ -41,12 +41,12 @@
   <view class="content-section" wx:if="{{selectedView === 'map'}}">
     <view class="section-heading"><text>当日路线</text><button bindtap="openMap">展开地图</button></view>
     <text class="section-help">编号看地点，青色线看方向。距离和耗时放在地图下方，不挤在图上。</text>
-    <route-summary pins="{{pins}}" segments="{{segments}}" places="{{places}}" route-rows="{{routeRows}}" bindopen-node="openNode"></route-summary>
+    <route-summary pins="{{pins}}" segments="{{segments}}" places="{{places}}" route-rows="{{routeRows}}" bind:open-node="openNode"></route-summary>
   </view>
 
   <view class="content-section" wx:else>
     <view class="section-heading"><text>今天怎么走</text></view>
     <text class="section-help">住宿、交通、餐食和活动使用不同标签，顺序一眼能扫清。</text>
-    <trip-timeline entries="{{timelineEntries}}" bindopen-node="openNode"></trip-timeline>
+    <trip-timeline entries="{{timelineEntries}}" bind:open-node="openNode"></trip-timeline>
   </view>
 </view>

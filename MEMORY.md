@@ -35,6 +35,7 @@
 | 微信平台预检 | `Runtime verified` | `docs/governance/evidence/2026-08-13-wechat-runtime-home-observation.md`；开发者工具已加载项目，调试 AppID 为本机调试分配值，真机/预览资格仍未知 |
 | 微信真实运行时 | `Runtime verified` | 引导页、D1 地图默认视图及地图→时间轴切换已经在模拟器渲染；Console 未见 JavaScript Error；已修复的组件 WXSS 警告见下一行，`WAWorker.js` 工具侧警告仍未归因 |
 | 提醒卡片 WXSS 兼容性 | `Runtime verified` | `docs/governance/evidence/2026-08-13-reminder-panel-wxss-runtime-repair.md`；禁止的组件标签选择器已改为类选择器，重新编译后未再出现该项目警告 |
+| 连字符自定义事件监听 | `Static verified` | `docs/governance/evidence/2026-08-13-hyphenated-event-binding-repair.md`；详情、地图、定位/天气、备注的 7 处监听已统一为 `bind:`，尚待模拟器链路复测 |
 | P0 纵向切片 | `unknown` | 前半段入口→D1 首页→地图/时间轴已验证；仍需验证一个详情及返回恢复 |
 | 用户验收 | `unknown` | 尚未由用户在指定设备和流程中确认 |
 
@@ -85,6 +86,12 @@
 - 根因是组件样式使用 `.note-actions button` 标签组合选择器；微信组件 WXSS 不允许标签选择器。
 - 改为显式 `.note-action` 类，并增加静态回归断言。类型检查、116 项测试、构建均通过；在 iPhone 15 Pro Max 模拟器重新编译后，Console 为 `Errors: 0` 且未复现该项目选择器警告。
 - 自动化控制在点击时间轴首项时失去窗口，详情与返回恢复仍是 `unknown`，不得据此将 P0 升级为通过。
+
+### 2026-08-13：修复连字符自定义事件监听并审计历史验收档案
+
+- 用户复测确认时间轴条目有点击响应但不跳转。根因是 `open-node` 及同类自定义事件仍使用 `bind事件名`，而不是微信要求的 `bind:事件名`。
+- 详情、地图、定位/天气、备注共 7 处监听已统一修复；新增全项目 WXML 禁止旧写法的静态合同。构建快照、WXML 静态合同和内存夹具流程也已从 `tests/e2e/` 重分类，避免静态或夹具证据被描述成真实 e2e。
+- 已审计用户保存的 2026-08-06 验收档案。它的灵动岛/胶囊、一级导航、提醒结构、PDF 对齐和三日页问题不与本轮冲突，但属于单独的产品/视觉重构；且档案目标是东京镰仓三日 C1，当前模拟器仍为 mock 两日 wireframe。事件修复目前仅为 `Static verified`，P0 仍须真实详情与返回复测。
 
 ## 记忆更新协议
 
