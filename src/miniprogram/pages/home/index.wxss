@@ -1,5 +1,5 @@
-.home-page { min-height: 100vh; padding: calc(env(safe-area-inset-top) + 24rpx) 30rpx 100rpx; box-sizing: border-box; background: var(--color-paper); }
-.topbar { display: grid; grid-template-columns: 1fr auto; gap: 16rpx; align-items: center; }
+.home-page { min-height: 100vh; padding: calc(env(safe-area-inset-top) + 24rpx) 30rpx calc(env(safe-area-inset-bottom) + 100rpx); box-sizing: border-box; background: var(--color-paper); }
+.topbar { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16rpx; align-items: center; box-sizing: border-box; }
 .search-button { min-width: 96rpx; height: 76rpx; margin: 0; padding: 0 18rpx; border-radius: 999rpx; background: var(--color-ink); color: var(--color-inverse); font-size: 23rpx; font-weight: 700; line-height: 76rpx; box-shadow: 0 12rpx 28rpx var(--color-shadow-medium); }
 .trip-heading { display: flex; align-items: flex-end; justify-content: space-between; margin-top: 44rpx; }
 .trip-title { display: block; color: var(--color-accent); font-size: 22rpx; font-weight: 800; }

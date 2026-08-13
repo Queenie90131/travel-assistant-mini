@@ -2,7 +2,7 @@
   position: relative;
   min-height: 100vh;
   overflow: hidden;
-  padding: 88rpx 40rpx 56rpx;
+  padding: calc(env(safe-area-inset-top) + 88rpx) 40rpx calc(env(safe-area-inset-bottom) + 56rpx);
   box-sizing: border-box;
   background: var(--color-paper);
 }

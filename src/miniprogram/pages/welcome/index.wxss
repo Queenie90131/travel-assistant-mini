@@ -3,7 +3,7 @@
   display: flex;
   align-items: center;
   min-height: 100vh;
-  padding: 64rpx 42rpx;
+  padding: calc(env(safe-area-inset-top) + 64rpx) 42rpx calc(env(safe-area-inset-bottom) + 64rpx);
   overflow: hidden;
   box-sizing: border-box;
   background: var(--color-ink);

@@ -1,5 +1,5 @@
 <view class="home-page">
-  <view class="topbar">
+  <view class="topbar" style="padding-right: {{topbarRightInset}}px;">
     <location-weather-bar location="{{locationLabel}}" weather-label="{{weatherLabel}}" bind:select-location="selectLocation" bind:retry-weather="retryWeather"></location-weather-bar>
     <button class="search-button" bindtap="openSearch" aria-label="搜索行程">搜索</button>
   </view>

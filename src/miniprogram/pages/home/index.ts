@@ -1,4 +1,5 @@
 import { buildRouteCanvasAnnotations } from '../../application/home/build-route-canvas-annotations';
+import { resolveCapsuleRightInset } from '../../application/layout/resolve-capsule-right-inset';
 import { resolveTimelineEntryNote } from '../../application/home/resolve-timeline-entry-note';
 import { NoteRepository } from '../../application/notes/note-repository';
 import { WechatStorage } from '../../adapters/wechat/wechat-storage';
@@ -20,6 +21,16 @@ function noteRepository() {
     () => new Date().toISOString(),
     () => `note-${Date.now()}-${Math.round(Math.random() * 10000)}`,
   );
+}
+
+function getTopbarRightInset(): number {
+  try {
+    const { windowWidth } = wx.getSystemInfoSync();
+    const { left } = wx.getMenuButtonBoundingClientRect();
+    return resolveCapsuleRightInset(windowWidth, left);
+  } catch {
+    return 0;
+  }
 }
 
 function buildDayData(day: TripDay) {
@@ -73,6 +84,11 @@ Page({
     editingNoteId: '',
     editingNoteContent: '',
     undoVisible: false,
+    topbarRightInset: 0,
+  },
+
+  onLoad() {
+    this.setData({ topbarRightInset: getTopbarRightInset() });
   },
 
   onShow() {

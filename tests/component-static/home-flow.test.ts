@@ -39,6 +39,18 @@ describe('home page component-static contract', () => {
     expect(`${home}\n${timeline}`).not.toMatch(/\bbind(?!:)[a-zA-Z][\w-]*-[\w-]+=/);
   });
 
+  it('reserves the native capsule area instead of placing custom controls beneath it', () => {
+    const home = [
+      '../../src/miniprogram/pages/home/index.ts',
+      '../../src/miniprogram/pages/home/index.wxml',
+      '../../src/miniprogram/pages/home/index.wxss',
+    ].map((path) => readFileSync(resolve(import.meta.dirname, path), 'utf8')).join('\n');
+    expect(home).toContain('wx.getMenuButtonBoundingClientRect()');
+    expect(home).toContain('topbarRightInset');
+    expect(home).toContain('padding-right: {{topbarRightInset}}px;');
+    expect(home).toContain('env(safe-area-inset-bottom)');
+  });
+
   it('keeps the current day when opening a detail', () => {
     const controller = readFileSync(resolve(import.meta.dirname, '../../src/miniprogram/pages/home/index.ts'), 'utf8');
     expect(controller).toContain('&day=${this.data.selectedDay}');

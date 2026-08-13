@@ -37,6 +37,7 @@
 | 提醒卡片 WXSS 兼容性 | `Runtime verified` | `docs/governance/evidence/2026-08-13-reminder-panel-wxss-runtime-repair.md`；禁止的组件标签选择器已改为类选择器，重新编译后未再出现该项目警告 |
 | 连字符自定义事件监听 | `Runtime verified` | `docs/governance/evidence/2026-08-13-hyphenated-event-binding-repair.md`、`docs/governance/evidence/2026-08-13-p0-vertical-slice-runtime.md`；详情链路已在模拟器复测，其他同类入口仍需分别验证 |
 | P0 纵向切片 | `Runtime verified` | `docs/governance/evidence/2026-08-13-p0-vertical-slice-runtime.md`；用户在模拟器完成入口→时间轴→详情→原生返回，时间轴状态保留 |
+| 自定义导航安全区 | `Static verified` | `docs/governance/evidence/2026-08-13-custom-navigation-safe-area-static.md`；已按真实胶囊边界预留首页右侧，并补齐三页上下安全区；待灵动岛和 320px 复测 |
 | 用户验收 | `unknown` | 尚未由用户在指定设备和流程中确认 |
 
 ## 未知与阻塞
@@ -97,6 +98,12 @@
 - 用户提供 14:11 的“地点详情”截图和 14:12 的返回首页截图。详情页显示原生返回入口及详情内容；返回后首页仍显示时间轴激活和 5 条条目。
 - 入口 → D1 首页 → 时间轴 → 详情 → 原生返回/状态恢复为 `Runtime verified`。这不代表真机、正式 AppID、全量内容包或用户最终验收通过。
 - 下一阶段是灵动岛/胶囊和 320px 的最小运行实验；未经用户确认，不把 tabBar、线框/PDF 内容或视觉体系重构混入该阶段。
+
+### 2026-08-13：实施自定义导航安全区最小方案，等待多尺寸复测
+
+- 首页使用 `wx.getMenuButtonBoundingClientRect()` 计算胶囊左侧可用宽度，并以动态右内边距让顶部内容避开胶囊；首页、引导页和欢迎页补齐顶部/底部安全区。
+- 方案保留现有自定义导航和搜索入口，不把 tabBar、线框/PDF 内容或提醒结构重构混入安全区修复。
+- 单元测试、首页静态合同、类型检查和构建通过；灵动岛机型与 320px 宽度截图未取得，因此状态保持 `Static verified`。
 
 ## 记忆更新协议
 
